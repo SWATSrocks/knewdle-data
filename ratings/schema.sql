@@ -178,3 +178,25 @@ CREATE TABLE IF NOT EXISTS bowl_ratings (
   PRIMARY KEY (shop, device, style)
 );
 CREATE INDEX IF NOT EXISTS bowl_ratings_by_device ON bowl_ratings (device, updated);
+
+-- The web version (docs/now/): one row per browser per day (an anonymous random ID kept in that browser),
+-- browsers that saved it to the home screen, and scans of the shop-kit QR codes (docs/go/).
+CREATE TABLE IF NOT EXISTS web_visits (
+  day        TEXT NOT NULL,
+  device     TEXT NOT NULL,
+  standalone INTEGER NOT NULL DEFAULT 0,
+  src        TEXT,
+  PRIMARY KEY (day, device)
+);
+CREATE TABLE IF NOT EXISTS web_saved (
+  device TEXT PRIMARY KEY,
+  day    TEXT NOT NULL,
+  ts     INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS qr_scans (
+  day  TEXT NOT NULL,
+  shop TEXT NOT NULL,
+  os   TEXT NOT NULL,
+  n    INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, shop, os)
+);

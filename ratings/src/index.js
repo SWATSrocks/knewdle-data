@@ -683,8 +683,10 @@ async function pulseStats(env) {
     env.DB.prepare("SELECT ts, src, medium, installer FROM installs ORDER BY ts DESC LIMIT 20").all(),
   ]);
   const rec = (recent.results || []).map((r) => ({ ts: r.ts, src: r.src, medium: r.medium, store: storeName(r.installer) }));
+  let web = null;
+  try { web = await webStats(env); } catch (e) { web = null; }   // before the web tables exist
   return { total: tot ? tot.n : 0, today: td ? td.n : 0, day, last: last || null,
-           sources_today: srcs.results || [], recent: rec };
+           sources_today: srcs.results || [], recent: rec, web };
 }
 async function install(request, env) {
   const b = await body(request);
@@ -733,6 +735,75 @@ async function install(request, env) {
     } catch (e) { /* the widget also checks /pulse every 15 minutes */ }
   }
   return json({ ok: true });
+}
+
+// ---------- The web version (docs/now/) and the shop-kit QR link (docs/go/) ----------
+const WEB_DEVICE = /^web-[a-z0-9]{16,40}$/;
+const QR_SHOP = /^[a-z0-9][a-z0-9.\-]{0,79}(@-?\d{1,3}\.\d{2},-?\d{1,3}\.\d{2})?$/;
+
+async function pushPulse(env, msg) {
+  if (!env.PULSE_KEY) return;
+  try {
+    await fetch("https://ntfy.sh/" + await pulseTopic(env.PULSE_KEY), { method: "POST", body: JSON.stringify({ ...msg, ts: Date.now() }) });
+  } catch (e) { /* Pulse also checks /pulse every 15 minutes */ }
+}
+
+// A browser opened the web version: counted once per day; "standalone" = opened from the home screen.
+async function webHello(request, env) {
+  const b = await body(request);
+  const device = String(b && b.device || "");
+  if (!WEB_DEVICE.test(device)) return json({ ok: false, error: "bad request" }, 400);
+  const day = etDay();
+  const standalone = b.standalone ? 1 : 0;
+  const src = tag(b.src) || null;
+  await env.DB.prepare(
+    "INSERT INTO web_visits (day, device, standalone, src) VALUES (?, ?, ?, ?) " +
+      "ON CONFLICT (day, device) DO UPDATE SET standalone = MAX(standalone, excluded.standalone), src = COALESCE(src, excluded.src)"
+  ).bind(day, device, standalone, src).run();
+  if (standalone || b.installed) {
+    const r = await env.DB.prepare("INSERT OR IGNORE INTO web_saved (device, day, ts) VALUES (?, ?, ?)").bind(device, day, Date.now()).run();
+    if (r && r.meta && r.meta.changes > 0) {
+      const w = await webStats(env);
+      await pushPulse(env, { kind: "web", what: "saved", saved_total: w.saved_total, visitors_today: w.visitors_today });
+    }
+  }
+  return json({ ok: true });
+}
+
+// A shop-kit QR code was scanned (the go page sends this before sending the phone on).
+async function qrScan(request, env) {
+  const b = await body(request);
+  const shop = String(b && b.shop || "").toLowerCase().slice(0, 120) || "kit";
+  const os = ["android", "ios", "other"].includes(b && b.os) ? b.os : "other";
+  if (!QR_SHOP.test(shop)) return json({ ok: false, error: "bad request" }, 400);
+  const day = etDay();
+  const who = "qr:" + await sha256((request.headers.get("cf-connecting-ip") || "?") + "|" + day);
+  const lim = await env.DB.prepare("SELECT count FROM limits WHERE who = ? AND day = ?").bind(who, day).first();
+  if (lim && lim.count >= 30) return json({ ok: true });
+  await env.DB.batch([
+    env.DB.prepare("INSERT INTO qr_scans (day, shop, os, n) VALUES (?, ?, ?, 1) ON CONFLICT (day, shop, os) DO UPDATE SET n = n + 1")
+      .bind(day, shop, os),
+    env.DB.prepare("INSERT INTO limits (who, day, count) VALUES (?, ?, 1) ON CONFLICT (who, day) DO UPDATE SET count = count + 1")
+      .bind(who, day),
+  ]);
+  const w = await webStats(env);
+  await pushPulse(env, { kind: "scan", shop, os, scans_today: w.scans_today });
+  return json({ ok: true });
+}
+
+async function webStats(env) {
+  const day = etDay();
+  const [vt, va, st, sd, qt, qa, qs] = await Promise.all([
+    env.DB.prepare("SELECT COUNT(*) AS n FROM web_visits WHERE day = ?").bind(day).first(),
+    env.DB.prepare("SELECT COUNT(DISTINCT device) AS n FROM web_visits").first(),
+    env.DB.prepare("SELECT COUNT(*) AS n FROM web_saved").first(),
+    env.DB.prepare("SELECT COUNT(*) AS n FROM web_saved WHERE day = ?").bind(day).first(),
+    env.DB.prepare("SELECT COALESCE(SUM(n), 0) AS n FROM qr_scans WHERE day = ?").bind(day).first(),
+    env.DB.prepare("SELECT COALESCE(SUM(n), 0) AS n FROM qr_scans").first(),
+    env.DB.prepare("SELECT shop, SUM(n) AS n FROM qr_scans WHERE day >= date('now','-30 days') GROUP BY shop ORDER BY n DESC LIMIT 5").all(),
+  ]);
+  return { visitors_today: vt ? vt.n : 0, visitors_total: va ? va.n : 0, saved_total: st ? st.n : 0, saved_today: sd ? sd.n : 0,
+           scans_today: qt ? qt.n : 0, scans_total: qa ? qa.n : 0, top_scans: qs.results || [] };
 }
 
 // Taps on the shopping links in the app's Instant tab (immi affiliate links). Counted per tap, pushed to Pulse with
@@ -875,6 +946,8 @@ export default {
         return json({ ok: true, ...(await pulseShopClicks(env)) }, 200, { "cache-control": "no-store" });
       }
       if (url.pathname === "/events" && request.method === "POST") return await events(request, env);
+      if (url.pathname === "/web/hello" && request.method === "POST") return await webHello(request, env);
+      if (url.pathname === "/go" && request.method === "POST") return await qrScan(request, env);
       if ((url.pathname === "/pulse/shops" || url.pathname === "/pulse/shop") && request.method === "GET") {
         if (!env.PULSE_KEY || !sameKey(String(url.searchParams.get("key") || ""), env.PULSE_KEY)) return json({ ok: false, error: "not found" }, 404);
         const days = Math.max(0, Math.min(3650, parseInt(url.searchParams.get("days") || "30", 10) || 0));

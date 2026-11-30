@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Knewdle NOW · Ramen near you</title>
+<meta name="description" content="Find real ramen near you, open right now. Search by style (tonkotsu, tsukemen, miso), late-night ramen, menus, hours and directions. Free, no sign-up.">
+<meta name="theme-color" content="#FFC93C">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Knewdle NOW">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:title" content="Knewdle NOW · Ramen near you">
+<meta property="og:description" content="Real ramen near you, open now. Search by style, late night, menus and directions.">
+<meta property="og:image" content="https://swatsrocks.github.io/knewdle-data/now/icon-512.png">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="bowl">🍜</span>Knewdle<span class="now">NOW</span></div>
+  <button class="where" id="where" type="button" aria-label="Change location"><span id="whereText">Finding you…</span> ▾</button>
+</header>
+
+<div id="getApp" class="getapp" hidden></div>
+
+<main id="main">
+  <section id="view-list" class="view">
+    <div class="filters">
+      <div class="row" id="radiusRow"></div>
+      <div class="row" id="chipRow"></div>
+    </div>
+    <div id="listHead" class="listhead"></div>
+    <div id="list" class="list" aria-live="polite"></div>
+  </section>
+  <section id="view-map" class="view" hidden>
+    <div id="map" class="map"></div>
+    <div class="mapchips row" id="mapChips"></div>
+  </section>
+  <section id="view-know" class="view" hidden></section>
+</main>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" data-v="list" class="on" type="button"><span>🍜</span>Find</button>
+  <button role="tab" data-v="map" type="button"><span>🗺️</span>Map</button>
+  <button role="tab" data-v="know" type="button"><span>📖</span>kNOWledge</button>
+</nav>
+
+<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true"></div>
+<div id="picker" class="sheet" hidden role="dialog" aria-modal="true"></div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
