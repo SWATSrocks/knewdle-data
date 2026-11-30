@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- When app.js or app.css change, bump ?v= on both so phones load the new files instead of a saved copy. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -17,7 +18,7 @@
 <meta property="og:description" content="Real ramen near you, open now. Search by style, late night, menus and directions.">
 <meta property="og:image" content="https://swatsrocks.github.io/knewdle-data/now/icon-512.png">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
-<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="app.css?v=3">
 </head>
 <body>
 <header class="top">
@@ -96,6 +97,6 @@
 <div id="picker" class="sheet" hidden role="dialog" aria-modal="true"></div>
 <div id="toast" class="toast" hidden></div>
 
-<script src="app.js" defer></script>
+<script src="app.js?v=3" defer></script>
 </body>
 </html>
