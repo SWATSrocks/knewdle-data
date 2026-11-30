@@ -108,6 +108,12 @@ jobs:
             --command "SELECT shop, stars FROM ratings WHERE device = 'smoke-test-device-0001'"
           npx -y wrangler@4 d1 execute knewdle-ratings --remote \
             --command "DELETE FROM ratings WHERE device = 'smoke-test-device-0001'"
+          # Web version: a visit and a QR scan are accepted, a bad ID is refused; then clean up.
+          code=$(curl -s -o /dev/null -w "%{http_code}" -X POST "$BASE/web/hello" -d '{"device":"not-a-web-id"}')
+          echo "bad web visit answered HTTP $code (expected 400)"; [ "$code" = "400" ]
+          curl -fsS -X POST "$BASE/web/hello" -d '{"device":"web-smoketest00000000","standalone":false}' ; echo
+          npx -y wrangler@4 d1 execute knewdle-ratings --remote \
+            --command "DELETE FROM web_visits WHERE device = 'web-smoketest00000000'"
           # A bowl rating round trip (bad style refused), then clean it up.
           code=$(curl -s -o /dev/null -w "%{http_code}" -X POST "$BASE/rate-bowl" -H "content-type: application/json" \
             -d '{"shop":"test.knewdle@0.00,0.00","style":"Bad Style!","stars":4,"device":"smoke-test-device-0001"}')

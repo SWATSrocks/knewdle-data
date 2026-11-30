@@ -741,13 +741,6 @@ async function install(request, env) {
 const WEB_DEVICE = /^web-[a-z0-9]{16,40}$/;
 const QR_SHOP = /^[a-z0-9][a-z0-9.\-]{0,79}(@-?\d{1,3}\.\d{2},-?\d{1,3}\.\d{2})?$/;
 
-async function pushPulse(env, msg) {
-  if (!env.PULSE_KEY) return;
-  try {
-    await fetch("https://ntfy.sh/" + await pulseTopic(env.PULSE_KEY), { method: "POST", body: JSON.stringify({ ...msg, ts: Date.now() }) });
-  } catch (e) { /* Pulse also checks /pulse every 15 minutes */ }
-}
-
 // A browser opened the web version: counted once per day; "standalone" = opened from the home screen.
 async function webHello(request, env) {
   const b = await body(request);
@@ -764,7 +757,7 @@ async function webHello(request, env) {
     const r = await env.DB.prepare("INSERT OR IGNORE INTO web_saved (device, day, ts) VALUES (?, ?, ?)").bind(device, day, Date.now()).run();
     if (r && r.meta && r.meta.changes > 0) {
       const w = await webStats(env);
-      await pushPulse(env, { kind: "web", what: "saved", saved_total: w.saved_total, visitors_today: w.visitors_today });
+      await pushPulse(env, { kind: "web", what: "saved", ts: Date.now(), saved_total: w.saved_total, visitors_today: w.visitors_today });
     }
   }
   return json({ ok: true });
@@ -787,7 +780,7 @@ async function qrScan(request, env) {
       .bind(who, day),
   ]);
   const w = await webStats(env);
-  await pushPulse(env, { kind: "scan", shop, os, scans_today: w.scans_today });
+  await pushPulse(env, { kind: "scan", ts: Date.now(), shop, os, scans_today: w.scans_today });
   return json({ ok: true });
 }
 
