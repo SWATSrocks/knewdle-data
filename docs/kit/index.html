@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knewdle NOW · Free shop kit</title>
+<meta name="description" content="Free printable Knewdle NOW kit for ramen shops: a table tent and stickers with your own QR code. Customers scan for your hours, menu and directions on iPhone or Android.">
+<link rel="icon" href="../now/icon-192.png">
+<style>
+:root{--ink:#2B2118;--yolk:#FFC93C;--chili:#E63946;--naruto:#FF5E9C;--scallion:#3DAA5C;--broth:#FFF4DC;--cream:#FFFBF1;--muted:#7A6A58}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--broth);color:var(--ink);font:16px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.top{background:var(--yolk);border-bottom:3px solid var(--ink);padding:14px 16px}
+.brand{font-weight:900;font-size:22px}
+.brand .now{background:var(--chili);color:var(--cream);border:2.5px solid var(--ink);border-radius:8px;padding:0 6px;font-size:13px;display:inline-block;transform:rotate(-8deg);margin-left:4px}
+main{max-width:760px;margin:0 auto;padding:16px}
+h1{margin:6px 0 4px;font-size:28px;line-height:1.1}
+.lede{margin:0 0 14px;font-weight:600}
+.search{width:100%;border:3px solid var(--ink);border-radius:16px;padding:12px 14px;font:inherit;font-weight:700;background:#fff}
+.results{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.results button{text-align:left;border:2.5px solid var(--ink);background:var(--cream);border-radius:14px;padding:10px 12px;font:inherit;font-weight:800;cursor:pointer}
+.results button small{display:block;font-weight:600;color:var(--muted)}
+.card{background:var(--cream);border:3px solid var(--ink);border-radius:20px;padding:16px;box-shadow:4px 4px 0 var(--ink);margin-top:16px}
+.card h2{margin:0;font-size:24px}
+.link{display:flex;gap:8px;margin-top:12px}
+.link input{flex:1;min-width:0;border:2.5px solid var(--ink);border-radius:12px;padding:10px;font:inherit;font-size:14px;background:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:2.5px solid var(--ink);border-radius:14px;padding:10px 14px;font:inherit;font-weight:900;background:var(--yolk);cursor:pointer;box-shadow:3px 3px 0 var(--ink);text-decoration:none;color:var(--ink)}
+.btn.alt{background:var(--cream)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.note{font-size:13px;color:var(--muted)}
+.previews{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.previews figure{margin:0}
+.previews figcaption{font-weight:800;font-size:14px;margin-top:6px}
+.how{margin-top:18px}
+.how li{margin:4px 0}
+
+/* ---------- the printed pieces ---------- */
+.tent{background:var(--yolk);border:4px solid var(--ink);border-radius:22px;padding:22px 20px;text-align:center;color:var(--ink);position:relative;overflow:hidden}
+.tent .kick{display:inline-block;background:var(--ink);color:var(--yolk);font-weight:900;font-size:13px;letter-spacing:.06em;padding:4px 10px;border-radius:8px}
+.tent .big{font-weight:900;font-size:30px;line-height:1.05;margin:10px 0 4px;letter-spacing:-.02em}
+.tent .big span{color:var(--cream);-webkit-text-stroke:1.5px var(--ink);paint-order:stroke fill;text-shadow:3px 3px 0 var(--chili)}
+.tent .shop{font-weight:900;font-size:18px;margin-top:4px}
+.tent .qrbox{background:#fff;border:4px solid var(--ink);border-radius:18px;padding:10px;display:inline-block;margin:12px 0 8px}
+.tent .qrbox canvas{display:block;width:100%;height:auto}
+.tent .sub{font-weight:800;font-size:14px}
+.tent .perks{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tent .perks b{background:var(--cream);border:2px solid var(--ink);border-radius:99px;padding:2px 9px;font-size:12px}
+.tent .foot{margin-top:10px;font-weight:900;font-size:13px}
+.sticker{background:var(--yolk);border:4px solid var(--ink);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12%}
+.sticker .qrbox{background:#fff;border:3px solid var(--ink);border-radius:12px;padding:6px;width:62%}
+.sticker .qrbox canvas{display:block;width:100%;height:auto}
+.sticker .t1{font-weight:900;font-size:13px;margin-bottom:4px}
+.sticker .t2{font-weight:900;font-size:12px;margin-top:4px}
+.sticker .t2 span{background:var(--chili);color:var(--cream);border:2px solid var(--ink);border-radius:6px;padding:0 4px}
+#print{display:none}
+
+@media print{
+  @page{size:letter;margin:0.4in}
+  html,body{background:#fff}
+  .top,main{display:none!important}
+  #print{display:block}
+  .tentpage{display:flex;flex-direction:column;justify-content:space-between;height:10.1in;overflow:hidden}
+  .tentpage .tent{height:4.85in;display:flex;flex-direction:column;justify-content:center;align-items:center;border-radius:0.25in;padding:0.15in 0.3in}
+  .tentpage .tent .big{font-size:22pt;margin:4pt 0 2pt}
+  .tentpage .tent .shop{font-size:13pt;margin:0}
+  .tentpage .tent .sub{font-size:10pt}
+  .tentpage .tent .perks{margin-top:5pt}
+  .tentpage .tent .foot{margin-top:5pt;font-size:9pt}
+  .tentpage .tent .qrbox{margin:0.08in 0}
+  .tentpage .tent.flip{transform:rotate(180deg)}
+  .tentpage .tent .qrbox{width:1.95in;padding:6px}
+  .tentpage .fold{text-align:center;font-size:9pt;color:#999;border-top:1px dashed #999;line-height:1}
+  .stickerpage{display:grid;grid-template-columns:repeat(2,3in);gap:0.35in;justify-content:center;align-content:start}
+  .stickerpage .sticker{width:3in}
+  .sticker .t1{font-size:12pt}.sticker .t2{font-size:11pt}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media (max-width:560px){.previews{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><span class="brand">🍜 Knewdle<span class="now">NOW</span></span></header>
+<main>
+  <h1>Free shop kit</h1>
+  <p class="lede">A table tent and stickers with your shop's own QR code. Customers scan it for your hours, menu and directions, and can stamp your shop in their Ramen Passport. Works on iPhone and Android, and it's free.</p>
+  <input class="search" id="q" type="search" placeholder="Find your shop (name or city)" autocomplete="off">
+  <div class="results" id="results"></div>
+
+  <section class="card" id="kit" hidden>
+    <h2 id="kName"></h2>
+    <div class="note" id="kAddr"></div>
+    <div class="link"><input id="kLink" readonly><button class="btn" id="copy" type="button">Copy</button></div>
+    <div class="note" style="margin-top:6px">iPhones open your shop's page on the Knewdle NOW website; Android phones go to the free app.</div>
+    <div class="row">
+      <button class="btn" id="pTent" type="button">🖨️ Print table tent</button>
+      <button class="btn alt" id="pSticker" type="button">🖨️ Print stickers</button>
+      <button class="btn alt" id="dlQR" type="button">⬇ QR image</button>
+      <button class="btn alt" id="share" type="button">↗ Send this kit</button>
+    </div>
+    <div class="previews">
+      <figure><div id="tentPrev"></div><figcaption>Table tent (prints on letter paper: fold on the line)</figcaption></figure>
+      <figure><div id="stickPrev" style="max-width:260px;margin:0 auto"></div><figcaption>Stickers (four 3-inch circles per page)</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="how">
+    <h3>How it works</h3>
+    <ol>
+      <li>Find your shop above.</li>
+      <li>Print the table tent or the stickers (any printer, or save as a PDF and send to a print shop).</li>
+      <li>Put them by the register, on tables or on the door.</li>
+    </ol>
+    <p class="note">Shop missing or wrong? Email <a href="mailto:info@swats.rocks">info@swats.rocks</a>. Want to stand out more? <a href="../featured/">Get your shop Featured</a>.</p>
+  </section>
+</main>
+<div id="print"></div>
+
+<script src="qr.js"></script>
+<script>
+(() => {
+  const BASE = "https://swatsrocks.github.io/knewdle-data/go/?shop=";
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  let shops = [], cur = null;
+
+  function hostOf(w) { try { return new URL(/^https?:/i.test(w) ? w : "https://" + w).hostname.replace(/^www\./, "").toLowerCase(); } catch (e) { return null; } }
+  // Shortest ID the go page understands: the shop's website when it has one (a smaller QR), else its full key.
+  function shopId(r) {
+    const h = r.w && hostOf(r.w);
+    const multi = h && shops.filter((x) => x.w && hostOf(x.w) === h).length > 1;   // chains share a website: use the location key
+    return h && !multi ? h : r.k;
+  }
+  const linkOf = (r) => BASE + encodeURIComponent(shopId(r)).replace(/%40/g, "@").replace(/%2C/g, ",") + "&c=shopkit";
+
+  function qrCanvas(text, px) {
+    const m = KnQR(text), n = m.length, q = 2, scale = Math.max(2, Math.floor(px / (n + q * 2)));
+    const c = document.createElement("canvas"); c.width = c.height = (n + q * 2) * scale;
+    const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.fillStyle = "#000";
+    for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (m[y][x]) g.fillRect((x + q) * scale, (y + q) * scale, scale, scale);
+    return c;
+  }
+  function tentHTML(r, flip) {
+    return `<div class="tent${flip ? " flip" : ""}"><div><span class="kick">FIND US ON</span></div>
+      <div class="big">Stamp us on<br><span>Knewdle NOW</span></div>
+      <div class="shop">${esc(r.n)}</div>
+      <div class="qrbox" data-qr></div>
+      <div class="sub">Scan for our hours, menu &amp; directions<br>iPhone or Android · free</div>
+      <div class="perks"><b>🍜 Ramen Passport</b><b>⭐ Rate your bowl</b><b>📍 Ramen near you</b></div>
+      <div class="foot">Knewdle NOW · ramen finder</div></div>`;
+  }
+  const stickerHTML = () => `<div class="sticker"><div class="t1">Scan for our hours &amp; menu</div><div class="qrbox" data-qr></div><div class="t2">🍜 Knewdle <span>NOW</span></div></div>`;
+  function fillQRs(root, text, px) { root.querySelectorAll("[data-qr]").forEach((el) => { el.innerHTML = ""; el.appendChild(qrCanvas(text, px)); }); }
+
+  function show(r) {
+    cur = r;
+    $("kit").hidden = false; $("results").innerHTML = "";
+    $("kName").textContent = r.n; $("kAddr").textContent = r.a || "";
+    $("kLink").value = linkOf(r);
+    $("tentPrev").innerHTML = tentHTML(r); fillQRs($("tentPrev"), linkOf(r), 300);
+    $("stickPrev").innerHTML = stickerHTML(); fillQRs($("stickPrev"), linkOf(r), 200);
+    history.replaceState(null, "", "?shop=" + encodeURIComponent(r.k));
+    $("kit").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function printIt(kind) {
+    if (!cur) return;
+    const link = linkOf(cur);
+    $("print").innerHTML = kind === "tent"
+      ? `<div class="tentpage">${tentHTML(cur, true)}<div class="fold">fold here</div>${tentHTML(cur, false)}</div>`
+      : `<div class="stickerpage">${stickerHTML().repeat(4)}</div>`;
+    fillQRs($("print"), link, 900);
+    setTimeout(() => window.print(), 100);
+  }
+
+  $("q").addEventListener("input", (e) => {
+    const q = e.target.value.trim().toLowerCase();
+    if (q.length < 2) { $("results").innerHTML = ""; return; }
+    const hits = shops.filter((r) => r.n.toLowerCase().includes(q) || (r.a || "").toLowerCase().includes(q)).slice(0, 25);
+    $("results").innerHTML = hits.length ? hits.map((r, i) => `<button type="button" data-i="${shops.indexOf(r)}">${esc(r.n)}<small>${esc(r.a || "")}</small></button>`).join("")
+      : '<div class="note">No match yet. Email info@swats.rocks and we\'ll add your shop.</div>';
+  });
+  $("results").addEventListener("click", (e) => { const b = e.target.closest("button[data-i]"); if (b) show(shops[+b.dataset.i]); });
+  $("copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("kLink").value); $("copy").textContent = "Copied!"; } catch (e) { $("kLink").select(); } setTimeout(() => { $("copy").textContent = "Copy"; }, 1500); });
+  $("pTent").addEventListener("click", () => printIt("tent"));
+  $("pSticker").addEventListener("click", () => printIt("sticker"));
+  $("dlQR").addEventListener("click", () => {
+    if (!cur) return;
+    const a = document.createElement("a"); a.href = qrCanvas(linkOf(cur), 1200).toDataURL("image/png");
+    a.download = "knewdle-now-qr-" + shopId(cur).replace(/[^a-z0-9]+/gi, "-") + ".png"; a.click();
+  });
+  $("share").addEventListener("click", async () => {
+    if (!cur) return;
+    const url = location.origin + location.pathname + "?shop=" + encodeURIComponent(cur.k);
+    const text = `Free Knewdle NOW kit for ${cur.n}: a table tent and stickers with your own QR code.`;
+    try { if (navigator.share) await navigator.share({ title: "Knewdle NOW shop kit", text, url }); else { await navigator.clipboard.writeText(text + " " + url); $("share").textContent = "Link copied!"; } } catch (e) { /* cancelled */ }
+  });
+
+  fetch("../now/shops.json").then((r) => r.json()).then((d) => {
+    shops = d.shops || [];
+    const want = new URLSearchParams(location.search).get("shop");
+    if (want) { const r = shops.find((x) => x.k === want) || shops.find((x) => x.k.startsWith(want + "@")); if (r) show(r); }
+  }).catch(() => { $("results").innerHTML = '<div class="note">Couldn\'t load the shop list. Try again in a moment.</div>'; });
+})();
+</script>
+</body>
+</html>
