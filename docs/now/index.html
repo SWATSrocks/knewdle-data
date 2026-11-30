@@ -16,8 +16,8 @@
 <meta property="og:title" content="Knewdle NOW · Ramen near you">
 <meta property="og:description" content="Real ramen near you, open now. Search by style, late night, menus and directions.">
 <meta property="og:image" content="https://swatsrocks.github.io/knewdle-data/now/icon-512.png">
-<link rel="stylesheet" href="app.css">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="app.css">
 </head>
 <body>
 <header class="top">
@@ -37,8 +37,50 @@
     <div id="list" class="list" aria-live="polite"></div>
   </section>
   <section id="view-map" class="view" hidden>
-    <div id="map" class="map"></div>
+    <div class="mapwrap" id="mapWrap"><div id="map"></div><div id="mapMsg" class="mapmsg" hidden></div></div>
     <div class="mapchips row" id="mapChips"></div>
+  </section>
+  <section id="view-instant" class="view" hidden>
+    <div class="instant">
+      <div class="ihero"><span class="jp">インスタント</span><h2>Instant ramen, leveled up</h2><p>Can't make it out? Slurp smarter at home.</p></div>
+      <div class="box immi">
+        <div class="ih"><b class="immilogo">immi</b><span class="pill">Healthier pick</span></div>
+        <p>High-protein, lower-carb, 100% plant-based instant ramen. All the slurp, way more fuel.</p>
+        <div class="stats">
+          <div style="--c:var(--chili)"><b>28g</b><span>protein</span></div>
+          <div style="--c:var(--yolk)"><b>17g</b><span>net carbs</span></div>
+          <div style="--c:var(--scallion)"><b>12g</b><span>fiber</span></div>
+          <div style="--c:var(--naruto)"><b>350</b><span>calories</span></div>
+        </div>
+        <p class="note">Per serving, as listed by immi. Also 900mg sodium, so check the full label if you're watching salt.</p>
+        <a class="btn go shoplink" href="https://shop.immieats.com/SWATSrocks" data-item="Shop healthier ramen" target="_blank" rel="noopener sponsored">🛒 Shop healthier ramen</a>
+        <div class="flv"><b>Flavors</b> <span class="note">· tap to shop</span></div>
+        <div class="tags flavors">
+          <a class="tag shoplink" href="https://collabs.shop/knx6wd" data-item="Spicy “Beef”" target="_blank" rel="noopener sponsored">Spicy “Beef” ↗</a>
+          <a class="tag shoplink" href="https://collabs.shop/iaenz2" data-item="Black Garlic “Chicken”" target="_blank" rel="noopener sponsored">Black Garlic “Chicken” ↗</a>
+          <a class="tag shoplink" href="https://collabs.shop/a2jm5z" data-item="Tom Yum “Shrimp”" target="_blank" rel="noopener sponsored">Tom Yum “Shrimp” ↗</a>
+          <a class="tag shoplink" href="https://collabs.shop/k0lqtu" data-item="Creamy “Chicken”" target="_blank" rel="noopener sponsored">Creamy “Chicken” ↗</a>
+          <a class="tag shoplink" href="https://collabs.shop/rjoohu" data-item="Spicy Red Miso" target="_blank" rel="noopener sponsored">Spicy Red Miso ↗</a>
+          <a class="tag shoplink" href="https://collabs.shop/bqt8ex" data-item="Roasted “Pork” Tonkotsu" target="_blank" rel="noopener sponsored">Roasted “Pork” Tonkotsu ↗</a>
+        </div>
+        <a class="bowlcard shoplink" href="https://collabs.shop/2eppfj" data-item="Bowl &amp; spoon set" target="_blank" rel="noopener sponsored">
+          <img src="immi_bowl_spoon.webp" alt="immi ceramic ramen bowl with a yellow spoon" width="96" height="96">
+          <span><b>The bowl &amp; spoon</b><br>immi's ceramic ramen bowl with a matching yellow spoon. Have another bowl. ↗</span>
+        </a>
+        <p class="note">Knewdle NOW may earn a commission when you shop through these links.</p>
+      </div>
+      <div class="box">
+        <h3>Pimp your packet</h3>
+        <p class="note">Five toppings that make any instant bowl taste like a shop bowl.</p>
+        <ul class="tips">
+          <li><span>🥚</span>Jammy egg: 6½ min boil, ice bath, peel.</li>
+          <li><span>🌿</span>Scallions + a handful of spinach or bok choy.</li>
+          <li><span>🌶️</span>Chili crisp or a drizzle of chili oil.</li>
+          <li><span>🧄</span>Grated garlic and a few drops of sesame oil.</li>
+          <li><span>🍙</span>A strip of nori and a sprinkle of sesame seeds.</li>
+        </ul>
+      </div>
+    </div>
   </section>
   <section id="view-know" class="view" hidden></section>
 </main>
@@ -46,6 +88,7 @@
 <nav class="tabs" role="tablist">
   <button role="tab" data-v="list" class="on" type="button"><span>🍜</span>Find</button>
   <button role="tab" data-v="map" type="button"><span>🗺️</span>Map</button>
+  <button role="tab" data-v="instant" type="button"><span>🛒</span>Instant</button>
   <button role="tab" data-v="know" type="button"><span>📖</span>kNOWledge</button>
 </nav>
 
@@ -53,7 +96,6 @@
 <div id="picker" class="sheet" hidden role="dialog" aria-modal="true"></div>
 <div id="toast" class="toast" hidden></div>
 
-<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>

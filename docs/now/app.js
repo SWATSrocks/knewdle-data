@@ -183,7 +183,7 @@ function setHere(p, label, save = true) {
   S.label = label || nearestCity(S.here) || "your spot";
   $("whereText").textContent = "Near " + S.label;
   if (save) store.set("here", { la: S.here.la, lo: S.here.lo, label: S.label, t: Date.now() });
-  S.shown = 60; render(); if (S.map) fitMap();
+  S.shown = 60; render(); if (S.map) fitMap(); else if (S.view === "map") showMap();
 }
 function locate(quiet) {
   if (!navigator.geolocation) { if (!quiet) pickCity(); return; }
@@ -397,12 +397,34 @@ function pickStyle() {
 }
 
 // ---------- map (MapLibre with free OpenFreeMap tiles) ----------
+// The map library loads only when the Map tab is first opened (a second CDN if the first is blocked).
+let mapLib = null;
+function loadMapLib() {
+  if (window.maplibregl) return Promise.resolve();
+  if (mapLib) return mapLib;
+  const tryOne = (src) => new Promise((ok, no) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+  mapLib = tryOne("https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js")
+    .catch(() => tryOne("https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"))
+    .catch((e) => { mapLib = null; throw e; });
+  return mapLib;
+}
+function mapMsg(html) { const m = $("mapMsg"); if (!html) { m.hidden = true; return; } m.innerHTML = html; m.hidden = false; }
+function showMap() {
+  if (!S.here) mapMsg('Pick a city or allow location to see ramen on the map. <div style="margin-top:8px"><button class="btn" id="useLoc" type="button">📍 Use my location</button> <button class="btn alt" id="pickCity" type="button">Pick a city</button></div>');
+  if (S.map) { S.map.resize(); return; }
+  if (!S.here) return;
+  mapMsg("Loading the map…");
+  loadMapLib().then(() => { mapMsg(""); initMap(); })
+    .catch(() => mapMsg('The map couldn\'t load on this connection. <button class="btn alt" id="retryMap" type="button">Try again</button>'));
+}
 function initMap() {
   if (S.map || !window.maplibregl) return;
   S.map = new maplibregl.Map({ container: "map", style: "https://tiles.openfreemap.org/styles/liberty",
     center: S.here ? [S.here.lo, S.here.la] : [-96, 38], zoom: S.here ? 11 : 3.5, attributionControl: { compact: true } });
   S.map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
+  S.map.on("error", (e) => { if (!S.mapLoaded) mapMsg("The map had trouble loading: " + esc((e && e.error && e.error.message) || "unknown error") + '. <button class="btn alt" id="retryMap" type="button">Try again</button>'); });
   S.map.on("load", () => {
+    S.mapLoaded = true; mapMsg("");
     S.map.addSource("shops", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
     S.map.addLayer({ id: "shops", type: "circle", source: "shops", paint: {
       "circle-radius": ["case", ["get", "f"], 11, 8], "circle-stroke-width": 2.5, "circle-stroke-color": "#2B2118",
@@ -480,6 +502,8 @@ document.addEventListener("click", (e) => {
   if (t.dataset.style) { S.style = t.dataset.style; $("picker").hidden = true; S.shown = 60; render(); return; }
   if (t.dataset.city) { const c = cities().find((x) => x.c === t.dataset.city); $("picker").hidden = true; if (c) setHere(c, c.c); return; }
   if (t.id === "pickLoc" || t.id === "useLoc") { $("picker").hidden = true; locate(false); return; }
+  if (t.id === "retryMap") { if (S.map) { S.map.remove(); S.map = null; S.mapLoaded = false; } showMap(); return; }
+  if (t.classList.contains("shoplink")) { shopTap(t.dataset.item, t.href); return; }
   if (t.id === "pickCity" || t.id === "where") { pickCity(); return; }
   if (t.id === "more") { S.shown += 60; render(); return; }
   if (t.id === "clearF") { S.style = null; S.late = false; S.openNow = false; S.onlyShops = false; render(); return; }
@@ -496,8 +520,11 @@ document.addEventListener("click", (e) => {
 function setView(v) {
   S.view = v;
   document.querySelectorAll(".tabs button").forEach((b) => b.classList.toggle("on", b.dataset.v === v));
-  for (const x of ["list", "map", "know"]) $("view-" + x).hidden = x !== v;
-  if (v === "map") { initMap(); setTimeout(() => S.map && S.map.resize(), 50); renderMapChips(); }
+  for (const x of ["list", "map", "instant", "know"]) $("view-" + x).hidden = x !== v;
+  window.scrollTo(0, 0);
+  document.body.classList.toggle("onmap", v === "map");
+  setHeadH();
+  if (v === "map") { renderMapChips(); showMap(); }
   if (v === "know") renderKnow();
 }
 function renderMapChips() {
@@ -508,8 +535,20 @@ function renderMapChips() {
 const _render = render;
 render = function () { _render(); if (S.view === "map") renderMapChips(); };
 
+// The Instant tab's immi links: counted like the app's (Pulse shows each tap), never slowing the tap down.
+function shopTap(item, link) {
+  try {
+    const body = JSON.stringify({ device: DEVICE, item: String(item || "").slice(0, 60), link });
+    if (navigator.sendBeacon) navigator.sendBeacon(WORKER + "/shopclick", body);
+    else fetch(WORKER + "/shopclick", { method: "POST", body, keepalive: true });
+  } catch (e) { /* the link still opens */ }
+}
+function setHeadH() { document.documentElement.style.setProperty("--headh", document.querySelector(".top").offsetHeight + "px"); }
+window.addEventListener("resize", setHeadH);
+
 // ---------- start ----------
 (async () => {
+  setHeadH();
   hello();
   getAppBanner();
   try { await load(); } catch (e) {

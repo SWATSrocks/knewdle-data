@@ -52,11 +52,32 @@ main{padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 16px)}
 .btn.wait{background:var(--cream);width:100%;justify-content:space-between}
 .btn small{font-weight:700;color:var(--muted)}
 
-.map{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 60px);bottom:calc(var(--tabh) + env(safe-area-inset-bottom))}
-.mapchips{position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top) + 70px);z-index:5}
+/* The map fills the space between the header and the tabs (--headh is set from the header's real height). */
+.mapwrap{position:fixed;left:0;right:0;top:var(--headh,64px);bottom:calc(var(--tabh) + env(safe-area-inset-bottom));z-index:1;background:#E8E2D4}
+.mapwrap #map{position:absolute;inset:0}
+.mapmsg{position:absolute;left:16px;right:16px;top:70px;z-index:3;background:var(--cream);border:3px solid var(--ink);border-radius:18px;padding:14px;box-shadow:4px 4px 0 var(--ink);font-weight:700}
+.mapchips{position:fixed;left:12px;right:12px;top:calc(var(--headh,64px) + 10px);z-index:5}
+body.onmap .getapp{display:none!important}
+.instant{padding:14px 16px;display:flex;flex-direction:column;gap:14px;max-width:700px;margin:0 auto}
+.ihero .jp{display:inline-block;background:var(--ink);color:var(--yolk);font-weight:900;font-size:13px;border-radius:99px;padding:3px 10px}
+.ihero h2{margin:8px 0 2px;font-size:26px}
+.ihero p{margin:0;font-weight:600}
+.immi .ih{display:flex;align-items:center;gap:10px}
+.immilogo{font-size:34px;color:#B5552B;letter-spacing:-.03em}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+.stats div{border:2.5px solid var(--ink);border-radius:14px;background:var(--c);text-align:center;padding:8px 2px}
+.stats b{display:block;font-size:20px}
+.stats span{font-size:11px;font-weight:800}
+.flv{margin-top:12px}
+.flavors .tag{text-decoration:none;font-size:13px;padding:4px 10px;background:var(--cream);cursor:pointer}
+.bowlcard{display:flex;gap:12px;align-items:center;margin-top:12px;border:2.5px solid var(--ink);border-radius:16px;padding:8px 12px;background:#fff;text-decoration:none;font-size:14px}
+.bowlcard img{width:84px;height:84px;object-fit:contain;flex:none}
+.tips{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.tips li{display:flex;gap:10px;align-items:center}
+.tips li span{width:34px;height:34px;border:2px solid var(--ink);border-radius:99px;background:var(--yolk);display:flex;align-items:center;justify-content:center;flex:none}
 
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;background:var(--cream);border-top:3px solid var(--ink);padding-bottom:env(safe-area-inset-bottom)}
-.tabs button{flex:1;border:0;background:none;padding:8px 4px;height:var(--tabh);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:800;font-size:12px;cursor:pointer}
+.tabs button{flex:1;min-width:0;border:0;background:none;padding:8px 2px;height:var(--tabh);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:800;font-size:12px;cursor:pointer}
 .tabs button span{font-size:20px;line-height:1}
 .tabs button.on{background:var(--yolk)}
 
