@@ -485,7 +485,7 @@ function getAppBanner() {
   if (IS_ANDROID) {
     el.innerHTML = `<span class="msg">Get the full app: Passport, stamps, widget</span><a href="${PLAY}&referrer=${encodeURIComponent("utm_source=web&utm_medium=banner&utm_campaign=" + (SRC || "web"))}" target="_blank" rel="noopener">Google Play</a><button class="x" type="button" aria-label="Dismiss">✕</button>`;
   } else if (IS_IOS && !STANDALONE) {
-    el.innerHTML = `<span class="msg">Add Knewdle NOW to your Home Screen: tap Share <b>⬆︎</b>, then “Add to Home Screen”.</span><button class="x" type="button" aria-label="Dismiss">✕</button>`;
+    el.innerHTML = `<span class="msg">Save it like an app: tap Share <b>⬆︎</b> then “Add to Home Screen”</span><button class="x" type="button" aria-label="Dismiss">✕</button>`;
   } else return;
   el.hidden = false;
   el.querySelector(".x").addEventListener("click", () => { el.hidden = true; store.set("bannerOff", Date.now() + 14 * 86400000); });
