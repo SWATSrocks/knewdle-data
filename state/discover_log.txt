@@ -1,42 +1,41 @@
-Vouched shops: 5
+Vouched shops: 6
   (vouched: 0s)
 {
-  "generated": "2026-11-23",
-  "published": 1287,
-  "by_way_found": {
-    "web": 8,
-    "chain": 59,
-    "hall": 11,
-    "noodle": 82,
-    "site": 52,
-    "name": 15,
-    "brand": 2,
-    "fsq": 1058,
-    "not ramen (hidden)": 2
-  },
-  "vouched": {
-    "published": 5
-  }
-}
-Names: scanning Overture…
-  Overture 2026-11-18.0: {'app': 4983, 'noodle': 117, 'name': 93, 'site': 92, 'brand': 5} (19s)
-  (names: 19s)
-{
-  "generated": "2026-11-23",
-  "published": 1295,
+  "generated": "2026-11-30",
+  "published": 1427,
   "by_way_found": {
     "web": 8,
     "chain": 60,
     "hall": 11,
-    "noodle": 88,
-    "site": 58,
+    "noodle": 87,
+    "site": 52,
     "name": 16,
     "brand": 2,
-    "fsq": 1052,
+    "fsq": 1191,
     "not ramen (hidden)": 2
   },
   "vouched": {
-    "published": 5
+    "published": 6
+  }
+}
+Names: Overture 2026-11-18.0 already scanned with these rules; skipping (new release monthly)
+  (names: 0s)
+{
+  "generated": "2026-11-30",
+  "published": 1427,
+  "by_way_found": {
+    "web": 8,
+    "chain": 60,
+    "hall": 11,
+    "noodle": 87,
+    "site": 52,
+    "name": 16,
+    "brand": 2,
+    "fsq": 1191,
+    "not ramen (hidden)": 2
+  },
+  "vouched": {
+    "published": 6
   },
   "names": {
     "app": 4983,
@@ -46,26 +45,24 @@ Names: scanning Overture…
     "brand": 5
   }
 }
-Foursquare: reading release 2026-11-17…
-  3830 US ramen places (181s)
-  1292 US ramen places Foursquare marks closed
-  (foursquare: 181s)
+Foursquare: release 2026-11-17 already read; skipping (new releases about monthly)
+  (foursquare: 0s)
 {
-  "generated": "2026-11-23",
-  "published": 1436,
+  "generated": "2026-11-30",
+  "published": 1427,
   "by_way_found": {
-    "web": 7,
+    "web": 8,
     "chain": 60,
     "hall": 11,
-    "noodle": 88,
-    "site": 58,
+    "noodle": 87,
+    "site": 52,
     "name": 16,
     "brand": 2,
-    "fsq": 1194,
+    "fsq": 1191,
     "not ramen (hidden)": 2
   },
   "vouched": {
-    "published": 5
+    "published": 6
   },
   "names": {
     "app": 4983,
@@ -86,7 +83,7 @@ Chains: reading store locators…
   Ichiran: 3 US locations (4 pages read)
   Hokkaido Ramen Santouka: 4 US locations (1 pages read)
   Marufuku Ramen: 1 US locations (16 pages read)
-  Mensho: 7 US locations (32 pages read)
+  Mensho: 8 US locations (33 pages read)
   Ramen Tatsu-ya: 8 US locations (1 pages read)
   Ramen Danbo: 3 US locations (1 pages read)
   HiroNori Craft Ramen: 1 US locations (1 pages read)
@@ -104,23 +101,23 @@ Chains: reading store locators…
   Yoshiharu Ramen: 0 US locations (1 pages read)
     Ichicoro Ramen: couldn't read https://www.ichicororamen.com/ (not allowed or unavailable)
   Ichicoro Ramen: 0 US locations (1 pages read)
-  (chains: 344s)
+  (chains: 349s)
 {
-  "generated": "2026-11-23",
-  "published": 1436,
+  "generated": "2026-11-30",
+  "published": 1428,
   "by_way_found": {
-    "web": 7,
-    "chain": 60,
+    "web": 8,
+    "chain": 61,
     "hall": 11,
-    "noodle": 88,
-    "site": 58,
+    "noodle": 87,
+    "site": 52,
     "name": 16,
     "brand": 2,
-    "fsq": 1194,
+    "fsq": 1191,
     "not ramen (hidden)": 2
   },
   "vouched": {
-    "published": 5
+    "published": 6
   },
   "names": {
     "app": 4983,
@@ -140,7 +137,7 @@ Chains: reading store locators…
     "Ichiran": 3,
     "Hokkaido Ramen Santouka": 4,
     "Marufuku Ramen": 1,
-    "Mensho": 7,
+    "Mensho": 8,
     "Ramen Tatsu-ya": 8,
     "Ramen Danbo": 3,
     "HiroNori Craft Ramen": 1,
@@ -161,54 +158,54 @@ Halls: reading food hall and market vendor directories…
   Durham Food Hall: no ramen vendors (1 pages read)
   Optimist Hall: no ramen vendors (1 pages read)
   Legacy Hall: Chef Chin’s Hibachi Ramen (1 pages read)
-  Uwajimaya Seattle: Samurai Noodle (1 pages read)
+  Uwajimaya Seattle: no ramen vendors (1 pages read)
   Uwajimaya Beaverton: Ramen Ryoma (1 pages read)
   Mitsuwa Marketplace Torrance: Santouka (1 pages read)
-  Transfer Co. Food Hall: Yatai (10 pages read)
   Mitsuwa Marketplace Chicago: Santouka (1 pages read)
+  Transfer Co. Food Hall: Yatai (10 pages read)
   Mitsuwa Marketplace Plano: Kabukiya Ramen, Totto Yama (1 pages read)
   Mitsuwa Marketplace Edgewater: Santouka, Tsujita (1 pages read)
   Pine Street Market: Matsunoki Ramen (1 pages read)
   Japan Village: Ramen Setagaya (17 pages read)
-  Boxyard RTP: no ramen vendors (1 pages read)
-    Halidom Eatery: couldn't read https://www.halidomeatery.com/directory (not allowed or unavailable)
-  Chattahoochee Food Works: Ramen and Poke Station By Flying Fish (1 pages read)
-  Time Out Market New York: Okiboru (1 pages read)
-  Krog Street Market: no ramen vendors (1 pages read)
-  Grand Central Market: no ramen vendors (1 pages read)
-  Chelsea Market: no ramen vendors (1 pages read)
   North Market: Satori Ramen Bar (1 pages read)
-  Camp North End: no ramen vendors (21 pages read)
+  Boxyard RTP: no ramen vendors (1 pages read)
+  Halidom Eatery: Wasabi Sushi & Ramen (1 pages read)
+  Time Out Market New York: Okiboru (1 pages read)
+  Chattahoochee Food Works: Ramen and Poke Station By Flying Fish (1 pages read)
+  Krog Street Market: no ramen vendors (1 pages read)
+  Chelsea Market: no ramen vendors (1 pages read)
+  Grand Central Market: no ramen vendors (1 pages read)
   Assembly Food Hall: no ramen vendors (1 pages read)
+  Reading Terminal Market: no ramen vendors (1 pages read)
+  Camp North End: no ramen vendors (21 pages read)
   Essex Market: no ramen vendors (1 pages read)
   DeKalb Market Hall: no ramen vendors (1 pages read)
-  Liberty Public Market: no ramen vendors (1 pages read)
   Denver Central Market: no ramen vendors (1 pages read)
   Politan Row Colony Square: no ramen vendors (1 pages read)
   Ferry Building Marketplace: no ramen vendors (1 pages read)
   Tokyo Central Gardena: no ramen vendors (1 pages read)
   Lyric Market: no ramen vendors (1 pages read)
-    Reading Terminal Market: couldn't read https://readingterminalmarket.org/merchant/ (not allowed or unavailable)
+    Liberty Public Market: couldn't read https://libertypublicmarketsd.com/vendors/ (not allowed or unavailable)
   Union Market: Ramen by UZU, Son of a Fish (37 pages read)
   Japan Center Malls: K Dragon Cuisine, Kushi Tsuru, Nande-Ya, Osakaya, Kui Shin Bo (47 pages read)
   Ponce City Market: no ramen vendors (60 pages read)
-  (halls: 127s)
+  (halls: 118s)
 {
-  "generated": "2026-11-23",
-  "published": 1436,
+  "generated": "2026-11-30",
+  "published": 1427,
   "by_way_found": {
-    "web": 7,
-    "chain": 60,
-    "hall": 11,
-    "noodle": 88,
-    "site": 58,
+    "web": 8,
+    "chain": 61,
+    "hall": 10,
+    "noodle": 87,
+    "site": 52,
     "name": 16,
     "brand": 2,
-    "fsq": 1194,
+    "fsq": 1191,
     "not ramen (hidden)": 2
   },
   "vouched": {
-    "published": 5
+    "published": 6
   },
   "names": {
     "app": 4983,
@@ -228,7 +225,7 @@ Halls: reading food hall and market vendor directories…
     "Ichiran": 3,
     "Hokkaido Ramen Santouka": 4,
     "Marufuku Ramen": 1,
-    "Mensho": 7,
+    "Mensho": 8,
     "Ramen Tatsu-ya": 8,
     "Ramen Danbo": 3,
     "HiroNori Craft Ramen": 1,
@@ -249,7 +246,6 @@ Halls: reading food hall and market vendor directories…
     "Union Market": 2,
     "Legacy Hall": 1,
     "Japan Village": 1,
-    "Uwajimaya Seattle": 1,
     "Uwajimaya Beaverton": 1,
     "Mitsuwa Marketplace Torrance": 1,
     "Mitsuwa Marketplace Chicago": 1,
@@ -264,52 +260,63 @@ Halls: reading food hall and market vendor directories…
   }
 }
 Certificate logs: searching crt.sh…
-    crt.sh nemar: 2760 names, 363 new ramen domains (70s)
-    crt.sh nemara:*: 129 names, 7 new ramen domains (59s)
-    crt.sh nemarb:*: 109 names, 1 new ramen domains (34s)
-    crt.sh nemarc:*: 69 names, 1 new ramen domains (22s)
-    crt.sh nemard:*: 10 names, 0 new ramen domains (85s)
-    crt.sh nemare:*: 63 names, 2 new ramen domains (37s)
-    crt.sh nemarf:*: 6 names, 0 new ramen domains (27s)
-    crt.sh nemarg:*: 45 names, 2 new ramen domains (41s)
-    crt.sh nemarh:*: 6 names, 0 new ramen domains (27s)
-    crt.sh nemari:*: 239 names, 6 new ramen domains (28s)
-    crt.sh nemarj:*: 2 names, 0 new ramen domains (46s)
-    crt.sh nemark:*: 23688 names, 1 new ramen domains (86s)
-    crt.sh nemarl:*: OperationalError: connection is bad: connection to server at "2a0e:ac00:c7:d449::5bc7:d449", port 5432 failed: Network is unreachable
-    crt.sh nemarm:*: 6 names, 0 new ramen domains (50s)
-    crt.sh nemarn:*: 123 names, 4 new ramen domains (75s)
-    crt.sh nemaro:*: 347 names, 11 new ramen domains (93s)
-    crt.sh nemarp:*: 84 names, 0 new ramen domains (73s)
-    crt.sh nemarq:*: 10 names, 1 new ramen domains (65s)
-    crt.sh nemarr:*: 5 names, 0 new ramen domains (92s)
-    crt.sh nemars:*: 11 names, 2 new ramen domains (88s)
-    crt.sh nemart:*: 143 names, 1 new ramen domains (81s)
-    crt.sh nemaru:*: 317 names, 10 new ramen domains (60s)
-    crt.sh nemarv:*: 14 names, 0 new ramen domains (73s)
-    crt.sh nemarw:*: 6 names, 0 new ramen domains (64s)
-    crt.sh nemarx:*: 2 names, 0 new ramen domains (29s)
-    crt.sh nemary:*: 13 names, 0 new ramen domains (30s)
-    crt.sh: out of time, 11 searches left for next run
-  412 ramen-named domains in certificate logs (25 searches answered)
-  reading 50 of them this run
-  (web: 1509s)
+    crt.sh nemar: 2296 names, 280 new ramen domains (24s)
+    crt.sh nemara:*: 87 names, 6 new ramen domains (12s)
+    crt.sh nemarb:*: 106 names, 1 new ramen domains (18s)
+    crt.sh nemarc:*: 58 names, 1 new ramen domains (19s)
+    crt.sh nemard:*: 10 names, 0 new ramen domains (26s)
+    crt.sh nemare:*: 58 names, 2 new ramen domains (39s)
+    crt.sh nemarf:*: 4 names, 0 new ramen domains (34s)
+    crt.sh nemarg:*: 36 names, 2 new ramen domains (14s)
+    crt.sh nemarh:*: 4 names, 0 new ramen domains (16s)
+    crt.sh nemari:*: 208 names, 3 new ramen domains (34s)
+    crt.sh nemarj:*: 2 names, 0 new ramen domains (42s)
+    crt.sh nemark:*: 23601 names, 1 new ramen domains (49s)
+    crt.sh nemarl:*: 4 names, 0 new ramen domains (45s)
+    crt.sh nemarm:*: 2 names, 0 new ramen domains (67s)
+    crt.sh nemarn:*: 119 names, 4 new ramen domains (74s)
+    crt.sh nemaro:*: 327 names, 9 new ramen domains (47s)
+    crt.sh nemarp:*: 83 names, 0 new ramen domains (44s)
+    crt.sh nemarq:*: 10 names, 1 new ramen domains (29s)
+    crt.sh nemarr:*: 5 names, 0 new ramen domains (27s)
+    crt.sh nemars:*: 11 names, 2 new ramen domains (17s)
+    crt.sh nemart:*: 129 names, 1 new ramen domains (29s)
+    crt.sh nemaru:*: 240 names, 9 new ramen domains (29s)
+    crt.sh nemarv:*: 14 names, 0 new ramen domains (32s)
+    crt.sh nemarw:*: 4 names, 0 new ramen domains (30s)
+    crt.sh nemarx:*: 2 names, 0 new ramen domains (30s)
+    crt.sh nemary:*: 13 names, 0 new ramen domains (35s)
+    crt.sh nemarz:*: 2 names, 0 new ramen domains (37s)
+    crt.sh nemar0:*: 0 names, 0 new ramen domains (18s)
+    crt.sh nemar1:*: 0 names, 0 new ramen domains (23s)
+    crt.sh nemar2:*: 0 names, 0 new ramen domains (21s)
+    crt.sh nemar3:*: 6 names, 2 new ramen domains (26s)
+    crt.sh nemar4:*: 2 names, 0 new ramen domains (24s)
+    crt.sh nemar5:*: 6 names, 0 new ramen domains (19s)
+    crt.sh nemar6:*: 3 names, 0 new ramen domains (32s)
+    crt.sh nemar7:*: 0 names, 0 new ramen domains (36s)
+    crt.sh nemar8:*: 4 names, 0 new ramen domains (52s)
+    crt.sh nemar9:*: 1 names, 0 new ramen domains (46s)
+  324 ramen-named domains in certificate logs (37 searches answered)
+  reading 3 of them this run
+  🍜 mrtokyopremium.com: Mr. Tokyo Premium: Endless Sushi • Ramen • Hibachi • Sake (1 location(s))
+  (web: 1276s)
 {
-  "generated": "2026-11-23",
-  "published": 1436,
+  "generated": "2026-11-30",
+  "published": 1427,
   "by_way_found": {
-    "web": 7,
-    "chain": 60,
-    "hall": 11,
-    "noodle": 88,
-    "site": 58,
+    "web": 8,
+    "chain": 61,
+    "hall": 10,
+    "noodle": 87,
+    "site": 52,
     "name": 16,
     "brand": 2,
-    "fsq": 1194,
+    "fsq": 1191,
     "not ramen (hidden)": 2
   },
   "vouched": {
-    "published": 5
+    "published": 6
   },
   "names": {
     "app": 4983,
@@ -329,7 +336,7 @@ Certificate logs: searching crt.sh…
     "Ichiran": 3,
     "Hokkaido Ramen Santouka": 4,
     "Marufuku Ramen": 1,
-    "Mensho": 7,
+    "Mensho": 8,
     "Ramen Tatsu-ya": 8,
     "Ramen Danbo": 3,
     "HiroNori Craft Ramen": 1,
@@ -350,7 +357,6 @@ Certificate logs: searching crt.sh…
     "Union Market": 2,
     "Legacy Hall": 1,
     "Japan Village": 1,
-    "Uwajimaya Seattle": 1,
     "Uwajimaya Beaverton": 1,
     "Mitsuwa Marketplace Torrance": 1,
     "Mitsuwa Marketplace Chicago": 1,
@@ -364,8 +370,7 @@ Certificate logs: searching crt.sh…
     "Japan Center Malls": 5
   },
   "web": {
-    "unreachable": 11,
-    "empty": 37,
-    "no US address": 2
+    "unreachable": 2,
+    "ok": 1
   }
 }
