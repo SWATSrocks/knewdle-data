@@ -589,7 +589,7 @@ async function events(request, env) {
   return json({ ok: true, kept });
 }
 function sinceDay(days) { return days > 0 ? etDay(new Date(Date.now() - (days - 1) * 86400000)) : "0000-00-00"; }
-async function pulseShops(env, days) {
+async function pulseShops(env, days, q) {
   const since = sinceDay(days);
   const [stats, info, vis] = await Promise.all([
     env.DB.prepare("SELECT shop, kind, SUM(n) AS n FROM shop_stats WHERE day >= ? GROUP BY shop, kind").bind(since).all(),
@@ -608,8 +608,12 @@ async function pulseShops(env, days) {
     out.set(r.shop, o);
   }
   for (const v of vis.results || []) { const o = out.get(v.shop); if (o) { o.people = v.people; o.repeat = v.repeat; } }
-  const shops = [...out.values()].sort((a, b) => b.stamp - a.stamp || b.go - a.go || b.open - a.open || b.seen - a.seen);
-  return { days, shops: shops.slice(0, 1000), shops_total: shops.length };
+  let shops = [...out.values()].sort((a, b) => b.stamp - a.stamp || b.go - a.go || b.open - a.open || b.seen - a.seen);
+  const total = shops.length;
+  // Pulse's search box: match the name or the shop key (its website), across every shop, not just the top 1,000.
+  const term = String(q || "").trim().toLowerCase().slice(0, 60);
+  if (term.length >= 2) shops = shops.filter((o) => String(o.name || "").toLowerCase().includes(term) || o.shop.includes(term));
+  return { days, q: term || null, shops: shops.slice(0, 1000), shops_total: total, matches: term.length >= 2 ? shops.length : null };
 }
 async function pulseShop(env, shop, days) {
   const since = sinceDay(days), month = since.slice(0, 7);
@@ -944,7 +948,7 @@ export default {
       if ((url.pathname === "/pulse/shops" || url.pathname === "/pulse/shop") && request.method === "GET") {
         if (!env.PULSE_KEY || !sameKey(String(url.searchParams.get("key") || ""), env.PULSE_KEY)) return json({ ok: false, error: "not found" }, 404);
         const days = Math.max(0, Math.min(3650, parseInt(url.searchParams.get("days") || "30", 10) || 0));
-        if (url.pathname === "/pulse/shops") return json({ ok: true, ...(await pulseShops(env, days)) }, 200, { "cache-control": "no-store" });
+        if (url.pathname === "/pulse/shops") return json({ ok: true, ...(await pulseShops(env, days, url.searchParams.get("q"))) }, 200, { "cache-control": "no-store" });
         const shop = String(url.searchParams.get("shop") || "").toLowerCase();
         if (!SHOP_KEY.test(shop)) return json({ ok: false, error: "bad request" }, 400);
         return json({ ok: true, ...(await pulseShop(env, shop, days)) }, 200, { "cache-control": "no-store" });
