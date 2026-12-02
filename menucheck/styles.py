@@ -14,6 +14,7 @@ Re-reads a site every 30 days; the first run reads everything.
 from __future__ import annotations
 
 import argparse
+from pathlib import Path
 import json
 import math
 import sys
@@ -74,6 +75,8 @@ def read_styles(crawler: Crawler, website: str, name: str) -> dict:
         return {"err": site.error or "unreachable"}
     best = []
     wait = next((p.waitlist for p in site.pages if p.waitlist), None)
+    ig = next((p.instagram for p in site.pages if p.instagram), None)
+    email = next((p.email for p in site.pages if p.email), None)
     for page in site.pages:
         v = classify(page.text, name)
         if v.kind != "none" and len(v.styles) > len(best):
@@ -81,9 +84,14 @@ def read_styles(crawler: Crawler, website: str, name: str) -> dict:
     combined = classify("\n".join(p.text for p in site.pages), name)
     if combined.kind != "none":
         best = sorted(set(best) | set(combined.styles))
-    rec = {"styles": best, "wk": 1}
+    rec = {"styles": best, "wk": 1, "ct": 1}
     if wait:
         rec["wait"] = wait
+    # Contact details travel separately (never into the public state file); see main().
+    if ig:
+        rec["_ig"] = ig
+    if email:
+        rec["_email"] = email
     return rec
 
 
@@ -93,6 +101,7 @@ def main() -> int:
     ap.add_argument("--workers", type=int, default=24)
     ap.add_argument("--focus", default="", help="'lat,lon': read sites near here first")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--contacts-out", default="", help="write found Instagram/email as SQL for the Worker's private database")
     args = ap.parse_args()
 
     config = load_json(CONFIG, {})
@@ -109,7 +118,8 @@ def main() -> int:
             continue
         prev = seen.get(k)
         # "wk": read since waitlist links were added (sites read before that get one more read now).
-        if prev is None or not prev.get("wk") or days_since(prev.get("checked")) >= RECHECK_DAYS:
+        # "ct": read since contact lookup was added (for Pulse's Outreach queue).
+        if prev is None or not prev.get("wk") or not prev.get("ct") or days_since(prev.get("checked")) >= RECHECK_DAYS:
             due.append((0 if prev is None else 1, prev.get("checked", "") if prev else "", k))
     due.sort()
     if args.focus.strip():
@@ -126,6 +136,7 @@ def main() -> int:
     print(f"{len(all_sites)} ramen websites; {len(due)} to read now")
 
     t0, done, found = time.time(), 0, 0
+    contacts: dict[str, tuple[str | None, str | None]] = {}
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futs = {pool.submit(read_styles, crawler, all_sites[k][0], all_sites[k][1]): k for _, _, k in due}
         for f in as_completed(futs):
@@ -135,6 +146,9 @@ def main() -> int:
             except Exception as e:  # one bad site never stops the run
                 rec = {"err": str(e)[:120]}
             rec["checked"] = today()
+            ig, em = rec.pop("_ig", None), rec.pop("_email", None)
+            if ig or em:
+                contacts[k] = (ig, em)
             seen[k] = rec
             done += 1
             found += bool(rec.get("styles"))
@@ -148,6 +162,13 @@ def main() -> int:
     published = {k: v["styles"] for k, v in sorted(seen.items()) if v.get("styles")}
     waits = {k: v["wait"] for k, v in sorted(seen.items()) if v.get("wait")}
     print(f"Done: {done} read in {time.time() - t0:.0f}s; {len(published)} sites with known styles, {len(waits)} with a waitlist link")
+    print(f"Contacts: {sum(1 for v in contacts.values() if v[0])} Instagram, {sum(1 for v in contacts.values() if v[1])} email")
+    if args.contacts_out and contacts:
+        q = lambda v: "NULL" if v is None else "'" + str(v).replace("'", "''") + "'"
+        rows = [f"INSERT INTO shop_contacts (site, ig, email, updated) VALUES ({q(k)}, {q(ig)}, {q(em)}, {q(today())}) "
+                f"ON CONFLICT (site) DO UPDATE SET ig = COALESCE(excluded.ig, ig), email = COALESCE(excluded.email, email), updated = excluded.updated;"
+                for k, (ig, em) in sorted(contacts.items())]
+        Path(args.contacts_out).write_text("\n".join(rows) + "\n")
     if args.dry_run:
         return 0
     STATE.write_text(json.dumps(state, separators=(",", ":")))

@@ -200,3 +200,19 @@ CREATE TABLE IF NOT EXISTS qr_scans (
   n    INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (day, shop, os)
 );
+
+-- Shops' own public Instagram account and email, read from their own websites by the weekly styles job.
+-- Private (only Pulse reads it), for Pulse's Outreach queue, where every message is sent by hand.
+CREATE TABLE IF NOT EXISTS shop_contacts (
+  site    TEXT PRIMARY KEY,   -- the shop's website key (host, or host + path), as in styles.json
+  ig      TEXT,
+  email   TEXT,
+  updated TEXT NOT NULL
+);
+-- Who has been sent their shop kit, and how (so the queue skips them, on any phone).
+CREATE TABLE IF NOT EXISTS outreach (
+  shop    TEXT NOT NULL,      -- shop key
+  channel TEXT NOT NULL,      -- 'ig' | 'email' | 'skip'
+  ts      INTEGER NOT NULL,
+  PRIMARY KEY (shop, channel)
+);

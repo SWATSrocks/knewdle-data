@@ -953,6 +953,25 @@ export default {
         if (!SHOP_KEY.test(shop)) return json({ ok: false, error: "bad request" }, 400);
         return json({ ok: true, ...(await pulseShop(env, shop, days)) }, 200, { "cache-control": "no-store" });
       }
+      // Pulse's Outreach queue: shops' own contact details, and who has been sent their kit.
+      if (url.pathname === "/pulse/contacts" && request.method === "GET") {
+        if (!env.PULSE_KEY || !sameKey(String(url.searchParams.get("key") || ""), env.PULSE_KEY)) return json({ ok: false, error: "not found" }, 404);
+        const [c, o] = await Promise.all([
+          env.DB.prepare("SELECT site, ig, email FROM shop_contacts").all(),
+          env.DB.prepare("SELECT shop, channel, ts FROM outreach").all(),
+        ]);
+        return json({ ok: true, contacts: c.results || [], sent: o.results || [] }, 200, { "cache-control": "no-store" });
+      }
+      if (url.pathname === "/pulse/outreach" && request.method === "POST") {
+        if (!env.PULSE_KEY || !sameKey(String(url.searchParams.get("key") || ""), env.PULSE_KEY)) return json({ ok: false, error: "not found" }, 404);
+        const b = await body(request);
+        const shop = String(b && b.shop || "").toLowerCase().slice(0, 120);
+        const channel = String(b && b.channel || "");
+        if (!SHOP_KEY.test(shop) || !["ig", "email", "skip"].includes(channel)) return json({ ok: false, error: "bad request" }, 400);
+        if (b.undo) await env.DB.prepare("DELETE FROM outreach WHERE shop = ? AND channel = ?").bind(shop, channel).run();
+        else await env.DB.prepare("INSERT OR REPLACE INTO outreach (shop, channel, ts) VALUES (?, ?, ?)").bind(shop, channel, Date.now()).run();
+        return json({ ok: true });
+      }
       if (url.pathname === "/pulse/map" && request.method === "GET") {
         if (!env.PULSE_KEY || !sameKey(String(url.searchParams.get("key") || ""), env.PULSE_KEY)) return json({ ok: false, error: "not found" }, 404);
         const days = Math.max(0, Math.min(3650, parseInt(url.searchParams.get("days") || "0", 10) || 0));

@@ -33,7 +33,22 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Read menus
-        run: python -u -m menucheck.styles --max-sites "${{ github.event.inputs.max_sites || '6000' }}" --focus "${{ github.event.inputs.focus }}"
+        run: python -u -m menucheck.styles --max-sites "${{ github.event.inputs.max_sites || '6000' }}" --focus "${{ github.event.inputs.focus }}" --contacts-out "$RUNNER_TEMP/contacts.sql"
+      # Shops' own Instagram and email (for Pulse's Outreach queue) go to the Worker's private database, never the repo.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Save shop contacts privately
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        working-directory: ratings
+        run: |
+          f="$RUNNER_TEMP/contacts.sql"
+          [ -s "$f" ] || { echo "no contacts found this run"; exit 0; }
+          echo "$(wc -l < "$f") shops with contact details"
+          npx -y wrangler@4 d1 execute knewdle-ratings --remote --file "$f" > /dev/null
+          rm -f "$f"
       - name: Publish
         run: |
           git config user.name "knewdle-bot"

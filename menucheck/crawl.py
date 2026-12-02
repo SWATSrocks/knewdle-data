@@ -20,6 +20,7 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
+from .contacts import email_of, instagram_of
 from .waitlist import find_waitlist
 
 BOT_NAME = "KnewdleNOW-MenuCheck"
@@ -65,6 +66,8 @@ class Page:
     url: str
     text: str
     waitlist: str | None = None   # the shop's own "join the waitlist" link on this page, if any
+    instagram: str | None = None  # the shop's own Instagram account linked on this page
+    email: str | None = None      # the shop's own email address on this page
 
 
 @dataclass
@@ -205,13 +208,13 @@ class Crawler:
         text, links, _ = self._page_parts(r)
         return text, links
 
-    def _page_parts(self, r: requests.Response) -> tuple[str, list[str], str | None]:
-        """Page text, menu-ish links, and the shop's own waitlist link (if it posts one)."""
+    def _page_parts(self, r: requests.Response) -> tuple[str, list[str], dict]:
+        """Page text, menu-ish links, and extras the shop posts: its waitlist link, Instagram account and email."""
         ctype = r.headers.get("content-type", "").lower()
         if "pdf" in ctype or r.url.lower().split("?")[0].endswith(".pdf"):
-            return _pdf_text(r.content), [], None
+            return _pdf_text(r.content), [], {}
         soup = BeautifulSoup(r.content, "html.parser")
-        wait = find_waitlist(soup, r.url)
+        extra = {"waitlist": find_waitlist(soup, r.url), "instagram": instagram_of(soup, r.url)}
         for tag in soup(["script", "style", "noscript", "svg", "iframe"]):
             tag.decompose()
         links = []
@@ -221,7 +224,8 @@ class Crawler:
             if href.startswith("http") and (MENU_HINT.search(label) or MENU_HINT.search(urlparse(href).path)):
                 links.append(href)
         text = soup.get_text("\n", strip=True)
-        return text, links, wait
+        extra["email"] = email_of(soup, r.url, text)
+        return text, links, extra
 
     def read_site(self, website: str) -> CrawlResult:
         url = website if website.startswith("http") else "https://" + website
@@ -247,8 +251,8 @@ class Crawler:
         if home is None:
             return CrawlResult(False, error=last_error)
 
-        home_text, links, wait = self._page_parts(home)
-        result = CrawlResult(True, [Page(home.url, home_text, wait)])
+        home_text, links, extra = self._page_parts(home)
+        result = CrawlResult(True, [Page(home.url, home_text, **extra)])
         site = _site_key(_host(home.url))
         seen = {_norm(home.url)}
         queue = _rank_menu_links(links)
@@ -277,9 +281,9 @@ class Crawler:
                 continue
             if r is None:
                 continue
-            text, sub_links, wait = self._page_parts(r)
+            text, sub_links, extra = self._page_parts(r)
             if text:
-                result.pages.append(Page(r.url, text, wait))
+                result.pages.append(Page(r.url, text, **extra))
             # A "Menus" page often just links to the real menu (a PDF or a "Dinner" page): look there next.
             deeper = [u for u in _rank_menu_links(sub_links) if _norm(u) not in seen and u not in queue]
             queue = deeper + queue
