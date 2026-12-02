@@ -564,5 +564,10 @@ window.addEventListener("resize", setHeadH);
   if (saved && saved.la != null) setHere(saved, saved.label, false);
   else if (!S.here) render();
   locate(true);
+  // Deep links (ad sitelinks, shares): ?tab=map|instant|know, ?late=1, ?open=1
+  if (params.get("late") === "1") { S.late = true; render(); }
+  if (params.get("open") === "1") { S.openNow = true; render(); }
+  const tab = params.get("tab");
+  if (!want && ["map", "instant", "know"].includes(tab)) setView(tab);
 })();
 })();
