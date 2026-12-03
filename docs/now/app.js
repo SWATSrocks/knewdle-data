@@ -357,7 +357,12 @@ function openShop(k, push = true) {
 }
 async function shareShop(r) {
   track(r, "share");
-  const url = location.origin + location.pathname + "?shop=" + encodeURIComponent(r.k) + "&src=share";
+  // The same link the Android app shares: opens the app on Android (or Google Play), this web app anywhere else.
+  const q = new URLSearchParams({ n: r.n.slice(0, 80), la: r.la.toFixed(5), lo: r.lo.toFixed(5) });
+  if (r.a) q.set("a", r.a.slice(0, 120));
+  const host = (r.w || "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").split("/")[0];
+  if (/^[a-z0-9.-]+\.[a-z]{2,}$/.test(host)) q.set("w", host);
+  const url = new URL("../s/?" + q.toString().replace(/\+/g, "%20"), location.href).href;
   const text = `${r.n}: ramen found with Knewdle NOW 🍜`;
   try {
     if (navigator.share) { await navigator.share({ title: r.n, text, url }); return; }
@@ -555,8 +560,24 @@ window.addEventListener("resize", setHeadH);
     $("list").innerHTML = '<div class="msgcard"><h3>Couldn\'t load ramen</h3><p>Check your connection and try again.</p><button class="btn" onclick="location.reload()" type="button">Try again</button></div>';
     return;
   }
-  const want = params.get("shop");
+  let want = params.get("shop");
   const saved = store.get("here", null);
+  // A shared spot (../s/ link): name + coordinates. Match it to our list, or show it as shared.
+  const sn = (params.get("n") || "").trim().slice(0, 80), sla = parseFloat(params.get("la")), slo = parseFloat(params.get("lo"));
+  if (!want && sn && isFinite(sla) && isFinite(slo) && Math.abs(sla) <= 90 && Math.abs(slo) <= 180) {
+    const pt = { n: sn, la: sla, lo: slo };
+    const w = (params.get("w") || "").trim().toLowerCase();
+    const hostOf = (u) => (u || "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").split("/")[0];
+    // Same place, or the same name or website within 1 km (map pins for one shop can sit a block apart).
+    const near = (x) => samePlace(x, pt) || (meters(x, pt) < 1000 && (x.n.toLowerCase().trim() === sn.toLowerCase() || (w && hostOf(x.w) === w.replace(/^www\./, ""))));
+    let r = S.shops.filter(near).sort((a, b) => meters(a, pt) - meters(b, pt))[0];
+    if (!r) {
+      r = { k: `shared@${sla.toFixed(4)},${slo.toFixed(4)}`, n: sn, la: sla, lo: slo, a: (params.get("a") || "").trim().slice(0, 120) || undefined,
+            w: /^[a-z0-9.-]+\.[a-z]{2,}$/.test(w) ? "https://" + w : undefined, t: "shop" };
+      S.shops.push(r);
+    }
+    want = r.k;
+  }
   if (want) {
     const r = S.shops.find((x) => x.k === want) || S.shops.find((x) => x.k.startsWith(want + "@")) || S.shops.find((x) => (x.w || "").toLowerCase().includes(want.toLowerCase()));
     if (r) { if (!saved) setHere({ la: r.la, lo: r.lo }, cityOf(r.a), false); openShop(r.k, false); }

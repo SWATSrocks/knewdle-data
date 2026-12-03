@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>You've gotta try this ramen spot · Knewdle NOW</title>
-<meta name="description" content="A friend shared a ramen spot with you on Knewdle NOW. Open it in the app to see the menu and get directions.">
+<meta name="description" content="A friend shared a ramen spot with you on Knewdle NOW. Open it to see hours, the menu and directions, on any phone.">
 <meta property="og:title" content="You've gotta try this ramen spot! 🍜">
 <meta property="og:description" content="A friend shared a ramen spot with you on Knewdle NOW. Tap to see it and get directions.">
 <meta property="og:type" content="website">
@@ -51,7 +51,7 @@
   <div id="none" class="hidden card">
     <h1>Find ramen near you</h1>
     <p>Knewdle NOW finds ramen shops near you, checks their menus and lets you collect stamps in your Ramen Passport.</p>
-    <a class="btn play" href="https://play.google.com/store/apps/details?id=com.swatsrocks.knewdle">Get Knewdle NOW free on Google Play</a>
+    <a class="btn go" href="../now/?src=share">🍜 Find ramen near you</a>
   </div>
 </main>
 <script>
@@ -65,6 +65,7 @@
   if (!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(site)) site = "";
   var ok = name && isFinite(la) && isFinite(lo) && Math.abs(la) <= 90 && Math.abs(lo) <= 180;
   if (!ok) { document.getElementById("none").classList.remove("hidden"); return; }
+  document.querySelector('meta[property="og:title"]').setAttribute("content", "You've gotta try " + name + "! 🍜");
 
   document.title = "Try " + name + " · Knewdle NOW";
   document.getElementById("name").textContent = name;
@@ -92,9 +93,12 @@
     // Try right away; the buttons stay for apps whose built-in browser blocks it.
     setTimeout(function () { location.href = intent; }, 250);
   } else {
-    // iPhone or computer: Knewdle NOW is on Android, so lead with directions.
-    openBtn.classList.add("hidden");
-    document.getElementById("playnote").textContent = "Knewdle NOW is on Android. On an iPhone? Use the directions below.";
+    // iPhone or computer: open this shop in the Knewdle NOW web version (works in any browser).
+    var web = "../now/?src=share&" + q;
+    openBtn.href = web;
+    document.getElementById("play").classList.add("hidden");
+    document.getElementById("playnote").textContent = "Opens in the Knewdle NOW web version. No download needed.";
+    setTimeout(function () { location.replace(web); }, 150);
   }
 })();
 </script>
