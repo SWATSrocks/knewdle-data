@@ -962,6 +962,22 @@ export default {
         ]);
         return json({ ok: true, contacts: c.results || [], sent: o.results || [] }, 200, { "cache-control": "no-store" });
       }
+      // A shop's Instagram or email typed in by hand in Pulse (for sites the weekly check can't read).
+      if (url.pathname === "/pulse/contact" && request.method === "POST") {
+        if (!env.PULSE_KEY || !sameKey(String(url.searchParams.get("key") || ""), env.PULSE_KEY)) return json({ ok: false, error: "not found" }, 404);
+        const b = await body(request);
+        const site = String(b && b.site || "").toLowerCase().trim().slice(0, 200);
+        const ig = String(b && b.ig || "").trim().replace(/^@/, "").replace(/^https?:\/\/(www\.)?instagram\.com\//i, "").replace(/\/.*$/, "").toLowerCase();
+        const email = String(b && b.email || "").trim().toLowerCase();
+        if (!/^[a-z0-9.-]+\.[a-z]{2,}(\/[a-z0-9._~\/-]*)?$/.test(site)) return json({ ok: false, error: "bad site" }, 400);
+        if (ig && !/^[a-z0-9._]{1,30}$/.test(ig)) return json({ ok: false, error: "bad instagram" }, 400);
+        if (email && !/^[^\s@]{1,64}@[a-z0-9.-]+\.[a-z]{2,}$/.test(email)) return json({ ok: false, error: "bad email" }, 400);
+        if (!ig && !email) return json({ ok: false, error: "empty" }, 400);
+        await env.DB.prepare("INSERT INTO shop_contacts (site, ig, email, updated) VALUES (?, ?, ?, ?) " +
+          "ON CONFLICT (site) DO UPDATE SET ig = COALESCE(excluded.ig, ig), email = COALESCE(excluded.email, email), updated = excluded.updated")
+          .bind(site, ig || null, email || null, new Date().toISOString().slice(0, 10)).run();
+        return json({ ok: true, site, ig: ig || null, email: email || null });
+      }
       if (url.pathname === "/pulse/outreach" && request.method === "POST") {
         if (!env.PULSE_KEY || !sameKey(String(url.searchParams.get("key") || ""), env.PULSE_KEY)) return json({ ok: false, error: "not found" }, 404);
         const b = await body(request);
