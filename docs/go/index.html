@@ -23,7 +23,8 @@
     ? "https://play.google.com/store/apps/details?id=com.swatsrocks.knewdle&referrer=" + encodeURIComponent(ref)
     : "../now/?src=" + (shared ? "share" : "qr") + (shop ? "&shop=" + encodeURIComponent(shop) : "");
   document.getElementById("go").href = dest;
-  var body = JSON.stringify({ shop: shop || "kit", os: os });
+  // No shop: name the campaign, e.g. "qr-anyphone" for the "Ramen on any phone" video's QR.
+  var body = JSON.stringify({ shop: shop || (camp === "shopkit" ? "kit" : ("qr-" + camp).slice(0, 80)), os: os });
   if (!shared) try {
     if (navigator.sendBeacon) navigator.sendBeacon("https://knewdle-ratings.swatsrocks.workers.dev/go", body);
     else fetch("https://knewdle-ratings.swatsrocks.workers.dev/go", { method: "POST", body: body, keepalive: true });
