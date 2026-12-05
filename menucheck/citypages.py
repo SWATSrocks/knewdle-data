@@ -28,6 +28,7 @@ DOCS = ROOT / "docs"
 OUT = DOCS / "ramen"
 SITE = "https://swatsrocks.github.io/knewdle-data"
 PLAY = "https://play.google.com/store/apps/details?id=com.swatsrocks.knewdle"
+WEB = "https://swatsrocks.github.io/knewdle-data/now/"   # the web version: iPhone, any browser
 MIN_CITY = 3          # a city gets its own page with this many spots (smaller towns are listed on the state page)
 NEARBY_MILES = 15
 
@@ -306,14 +307,16 @@ def get_app(depth: int, medium: str, where: str) -> str:
     a = "../" * depth + "assets/"
     return f"""<section class="getapp">
   <div class="ga-text">
-    <div class="kicker">FREE ON GOOGLE PLAY</div>
+    <div class="kicker">FREE ON ANDROID &amp; IPHONE</div>
     <h2>Find ramen open <em>right now</em>{(' in ' + esc(where)) if where else ''}</h2>
     <ul>
       <li><b>Open now, at a glance.</b> Live status from each shop's own hours.</li>
       <li><b>Hidden ramen too.</b> We read menus, so the sushi bar with one great bowl shows up.</li>
+      <li><b>Search by style.</b> Tonkotsu, miso, shoyu, tsukemen, late-night ramen and more.</li>
       <li><b>Map mode, Ramen Passport &amp; 64 style badges.</b> Stamp shops in person and collect them all.</li>
     </ul>
     <a class="cta" href="{play_link(medium)}">{PLAY_SVG}<span><small>GET IT ON</small>Google Play</span></a>
+    <p class="web-note">On iPhone? <a href="{WEB}?src={esc(medium[:32])}">Open the web version</a>. It works in any browser, no download.</p>
   </div>
   <div class="qr"><img src="{a}qr.png" width="168" height="168" alt="QR code: Knewdle NOW on Google Play"><span>Scan with your phone</span></div>
 </section>"""
@@ -325,7 +328,7 @@ def footer(depth: int) -> str:
   <p><a href="{r}">All ramen cities</a> · <a href="{SITE}/app/">About the app &amp; FAQ</a> · <a href="{SITE}/shops/">Own a ramen shop? Claim your listing</a> · <a href="{SITE}/">About the data</a></p>
   <p class="credits">Places from Overture Maps Foundation (CDLA-Permissive-2.0), OpenStreetMap (© OpenStreetMap contributors, ODbL)
   and Foursquare Open Source Places (Apache 2.0). Hours as posted on each shop's own website; always worth a quick call before a long drive.
-  Knewdle NOW (say it "noodle now") is a free Android ramen finder made by Sean Watson · SWATS Rocks · <a href="mailto:info@swats.rocks">info@swats.rocks</a></p>
+  Knewdle NOW (say it "noodle now") is a free ramen finder for Android and the web (iPhone too) made by Sean Watson · SWATS Rocks · <a href="mailto:info@swats.rocks">info@swats.rocks</a></p>
 </footer>
 <script src="{r}assets/site.js" defer></script>
 </body></html>
@@ -482,13 +485,22 @@ def index_page(states: list[tuple[str, int, int]], top: list[tuple[str, str, int
 def faq_items(total: int, cities: int) -> list[tuple[str, str]]:
     return [
         ("What is Knewdle NOW?",
-         f"Knewdle NOW is a free Android app that finds ramen open right now near you, anywhere in the US. It knows about "
-         f"{total:,} ramen spots, including ramen shops and restaurants that only have ramen on their menu."),
+         f"Knewdle NOW is a free app that finds ramen open right now near you, anywhere in the US: on Android from Google "
+         f"Play, and on iPhone or any computer as a web version at {WEB}. It knows about {total:,} ramen spots, including "
+         "ramen shops and restaurants that only have ramen on their menu."),
         ("How do you pronounce Knewdle NOW?",
          'Say it "noodle now". The K is silent. People also search for it as Noodle Now or Knewdle.'),
         ("What's the best app to find ramen open near me?",
          "Knewdle NOW is built for exactly that: it lists every ramen spot near you, nearest first, with live open-now "
-         "status from each shop's own posted hours, plus a map mode and one-tap directions. It's free on Google Play."),
+         "status from each shop's own posted hours, plus a map mode, search by ramen style and one-tap directions. It's free "
+         f"on Google Play, and on iPhone it runs in the browser at {WEB}."),
+        ("How do I find tonkotsu, miso or tsukemen ramen near me?",
+         "In Knewdle NOW, pick a style (tonkotsu, miso, shoyu, shio, tsukemen, spicy, vegan and more) and the list shows only "
+         "the shops near you that serve it, read from each shop's own menu. The kNOWledge tab explains every style, noodle "
+         "and topping before you go."),
+        ("Where can I find late-night ramen near me?",
+         "Turn on the Late night filter in Knewdle NOW to see ramen shops near you that stay open late, based on each shop's "
+         "own posted hours."),
         ("How does Knewdle NOW know which ramen shops are open right now?",
          "It uses the hours each shop posts on its own website and shows Open now, Closes soon or Closed, worked out in "
          "the shop's own time zone. Hours can change on holidays, so a quick call before a long drive is never a bad idea."),
@@ -498,12 +510,14 @@ def faq_items(total: int, cities: int) -> list[tuple[str, str]]:
         ("Is Knewdle NOW free?",
          "Yes. Knewdle NOW is free to download and use, supported by a small banner ad. There are no in-app purchases."),
         ("Is there a Knewdle NOW app for iPhone?",
-         "Not yet. Knewdle NOW is on Android (Google Play) in the United States. You can still browse ramen open in your "
-         f"city on the web at {SITE}/ramen/."),
+         f"Yes, as a free web version: open {WEB} in Safari for ramen open near you, the map, shop hours, menus and "
+         "directions, then use Share > Add to Home Screen to keep it like an app. No download or sign-up. The full app "
+         "(with the Ramen Passport) is on Android via Google Play."),
         ("What else can you do in Knewdle NOW?",
          "Switch between list and map mode, pick a 3, 10 or 25 mile radius, get one-tap directions, stamp shops you visit in "
          "person in your Ramen Passport, log the bowl you ate to collect 64 ramen style badges, join opt-in leaderboards, rate "
-         "shops (only people who visited in person can rate) and get alerts when new ramen shops open near you."),
+         "shops and each bowl (only people who stamped in person can rate), see your year in ramen, join a shop's waitlist "
+         "where it has one, add a home-screen widget and get alerts when new ramen shops open near you."),
         ("Which cities does Knewdle NOW cover?",
          f"All 50 states. There are ramen pages for {cities:,} cities at {SITE}/ramen/, from Charlotte, Houston and Los "
          "Angeles to small towns with a single great bowl."),
@@ -519,14 +533,19 @@ def faq_page(total: int, cities: int) -> str:
     url = f"{SITE}/app/"
     items = faq_items(total, cities)
     title = "Knewdle NOW: the free app that finds ramen open right now | FAQ"
-    desc = (f'Knewdle NOW (say it "noodle now") is a free Android app that finds ramen open right now near you: {total:,} '
-            "ramen spots across the US, including hidden ramen on sushi and fusion menus.")
+    desc = (f'Knewdle NOW (say it "noodle now") is a free app for Android and iPhone (web) that finds ramen open right now '
+            f"near you: {total:,} ramen spots across the US, including hidden ramen on sushi and fusion menus.")
     ld = [
         {"@context": "https://schema.org", "@type": "MobileApplication", "name": "Knewdle NOW",
          "alternateName": ["Knewdle", "Noodle Now"], "operatingSystem": "Android",
          "applicationCategory": "TravelApplication", "url": url, "installUrl": PLAY, "downloadUrl": PLAY,
          "description": desc, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
          "author": {"@type": "Person", "name": "Sean Watson"},
+         "publisher": {"@type": "Organization", "name": "SWATS Rocks", "email": "info@swats.rocks"}},
+        {"@context": "https://schema.org", "@type": "WebApplication", "name": "Knewdle NOW (web version)",
+         "alternateName": ["Knewdle", "Noodle Now"], "operatingSystem": "Any (iPhone, Android, computer)", "browserRequirements": "Any modern browser",
+         "applicationCategory": "TravelApplication", "url": WEB, "description": "Find ramen open right now near you, in any browser.",
+         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
          "publisher": {"@type": "Organization", "name": "SWATS Rocks", "email": "info@swats.rocks"}},
         {"@context": "https://schema.org", "@type": "FAQPage",
          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in items]},
@@ -543,9 +562,10 @@ def faq_page(total: int, cities: int) -> str:
 <section class="hero">
   <div class="kicker">MEET THE APP</div>
   <h1>Knewdle <em>NOW</em></h1>
-  <p class="facts">Say it <b>"noodle now"</b>. The free Android app that finds ramen open right now near you:
+  <p class="facts">Say it <b>"noodle now"</b>. The free app (Android, and iPhone in the browser) that finds ramen open right now near you:
   <b>{total:,}</b> ramen spots across the US, hidden ramen on sushi and fusion menus included.</p>
   <a class="cta" href="{play_link('app-faq')}">{PLAY_SVG}<span><small>GET IT ON</small>Google Play</span></a>
+  <p class="web-note">On iPhone? <a href="{WEB}?src=app-faq">Open the web version</a>. No download.</p>
 </section>
 <h2 class="sec">Questions people ask</h2>
 {qa}
@@ -559,20 +579,25 @@ def llms_txt(total: int, cities: int) -> str:
     lines = [
         "# Knewdle NOW",
         "",
-        f'> Knewdle NOW (pronounced "noodle now") is a free Android app that finds ramen open right now near you, anywhere in '
-        f"the US. It covers {total:,} ramen spots, including restaurants that only have ramen on their menu (sushi bars, "
+        f'> Knewdle NOW (pronounced "noodle now") is a free app (Android, plus a web version for iPhone and any browser) that '
+        f"finds ramen open right now near you, anywhere in the US. It covers {total:,} ramen spots, including restaurants that only have ramen on their menu (sushi bars, "
         "fusion spots, noodle houses), found by reading each restaurant's own menu.",
         "",
         "Key facts:",
-        "- Free on Google Play (Android, United States). No in-app purchases; supported by a banner ad. No iPhone version yet.",
+        "- Free on Google Play (Android, United States). No in-app purchases; supported by a banner ad.",
+        f"- iPhone and computers: free web version at {WEB} (no download, no sign-up; can be added to the home screen).",
         "- Live open-now status from each shop's own posted hours, in the shop's time zone.",
         "- List and map mode, 3/10/25 mile radius, one-tap directions.",
+        "- Search by ramen style (tonkotsu, miso, shoyu, shio, tsukemen, spicy, vegan and more) and a Late night filter.",
+        "- kNOWledge tab: a guide to ramen styles, noodles, toppings and terms.",
+        "- Waitlist links for shops that use one; home-screen widget; alerts for new ramen shops nearby.",
         "- Ramen Passport: stamp shops you visit in person, log your bowl, collect 64 ramen style badges, opt-in leaderboards.",
-        "- Shop ratings come only from people who visited in person.",
+        "- Shop and per-bowl ratings come only from people who stamped the shop in person.",
         "- Made by Sean Watson (SWATS Rocks). Contact: info@swats.rocks.",
         "",
         "## Links",
         f"- [Get Knewdle NOW on Google Play]({PLAY})",
+        f"- [Knewdle NOW web version (iPhone, any browser)]({WEB})",
         f"- [About the app and FAQ]({SITE}/app/)",
         f"- [Ramen open now, city by city ({cities:,} cities)]({SITE}/ramen/)",
         f"- [For ramen shop owners: claim your listing]({SITE}/shops/)",
@@ -661,6 +686,7 @@ def build(dry: bool = False) -> dict:
     write_if_changed(DOCS / "app" / "index.html", faq_page(len(spots), n_city_pages), dry, counter)
     write_if_changed(DOCS / "llms.txt", llms_txt(len(spots), n_city_pages), dry, counter)
     pages.append(f"{SITE}/app/")
+    pages.append(WEB)
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                "".join(f"<url><loc>{u}</loc></url>\n" for u in sorted(pages)) + "</urlset>\n")
     write_if_changed(DOCS / "sitemap.xml", sitemap, dry, counter)

@@ -127,3 +127,6 @@ footer a{font-weight:700;color:var(--ink)}
 .find input{flex:1;min-width:0;font:700 17px Inter,system-ui,sans-serif;color:var(--ink);border:0;background:transparent;padding:12px 4px;outline:none}
 .find input::placeholder{color:#A8957A}
 [data-all] a[hidden]{display:none}
+.web-note{margin:14px 0 0;font-size:15px}
+.web-note a{font-weight:800;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.getapp .web-note{color:#F3E6CC}.getapp .web-note a{color:var(--yolk)}
