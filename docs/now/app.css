@@ -124,3 +124,4 @@ body.onmap .getapp{display:none!important}
 .foot a{color:var(--muted)}
 .maplibregl-popup-content{border:2.5px solid var(--ink);border-radius:14px;font:inherit;font-weight:800;padding:8px 12px}
 @media (min-width:700px){.list{max-width:700px;margin:0 auto}.filters,.listhead{max-width:700px;margin-left:auto;margin-right:auto}}
+.box>.bowlcard:first-child{margin-top:0}
