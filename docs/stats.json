@@ -1,26 +1,27 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "overture_release": "2026-11-18.0",
   "candidates": 47157,
-  "checked_this_run": 61,
+  "checked_this_run": 11592,
   "results_this_run": {
-    "serves": 46,
-    "error": 9,
-    "none": 5,
-    "robots": 1
+    "none": 147,
+    "error": 10455,
+    "serves": 868,
+    "shop": 105,
+    "robots": 17
   },
   "all_known": {
-    "none": 29773,
+    "none": 29920,
     "platform": 2084,
-    "serves": 2365,
-    "shop": 139,
-    "error": 10592,
-    "robots": 2204
+    "serves": 2341,
+    "error": 10464,
+    "robots": 2221,
+    "shop": 127
   },
-  "published": 2504,
+  "published": 2468,
   "more_published": 1427,
   "more": {
-    "generated": "2026-11-30",
+    "generated": "2026-12-07",
     "published": 1427,
     "by_way_found": {
       "web": 8,
@@ -88,8 +89,9 @@
       "Japan Center Malls": 5
     },
     "web": {
-      "unreachable": 2,
-      "ok": 1
+      "unreachable": 1,
+      "empty": 2,
+      "elsewhere": 1
     }
   }
 }
