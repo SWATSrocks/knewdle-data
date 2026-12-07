@@ -37,8 +37,9 @@ jobs:
         run: |
           set -e
           W=$( [ -d /mnt ] && [ -w /mnt ] && echo /mnt/osm || echo "$RUNNER_TEMP/osm" ); sudo mkdir -p "$W"; sudo chown "$USER" "$W"
-          # Retry refused connections and dropped downloads too (Geofabrik sometimes turns connections away for a bit)
-          curl -fsSL --retry 6 --retry-delay 60 --retry-connrefused --retry-all-errors \
+          # Retry refused connections and dropped downloads too. Geofabrik sometimes turns connections away for a
+          # while (us-midwest was refused for 6 minutes straight on 2026-12-07), so keep trying for up to ~40 minutes.
+          curl -fsSL --retry 20 --retry-delay 120 --retry-connrefused --retry-all-errors \
             -A "knewdle-data (https://github.com/SWATSrocks/knewdle-data)" \
             -o "$W/r.osm.pbf" "https://download.geofabrik.de/north-america/$R-latest.osm.pbf"
           ls -la "$W/r.osm.pbf"
@@ -64,8 +65,11 @@ jobs:
           path: out/ramen.geojsonseq
           retention-days: 2
 
+  # Runs even if a region failed: that region's ramen from the last good run (kept in state/osm_parts/) is used
+  # instead, so one unreachable download doesn't hold back the other four.
   publish:
     needs: region
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -80,13 +84,23 @@ jobs:
           path: parts
       - name: Pick out the ramen
         run: |
-          cat parts/*/ramen.geojsonseq > all.geojsonseq
+          mkdir -p state/osm_parts
+          for n in us-west us-midwest us-northeast us-south us-puerto-rico; do
+            if [ -s "parts/osm-$n/ramen.geojsonseq" ]; then
+              cp "parts/osm-$n/ramen.geojsonseq" "state/osm_parts/$n.geojsonseq"
+            elif [ -s "state/osm_parts/$n.geojsonseq" ]; then
+              echo "::warning::$n didn't download this time; using its ramen from the last good run"
+            else
+              echo "::error::$n didn't download and there's no earlier copy; not publishing"; exit 1
+            fi
+          done
+          cat state/osm_parts/*.geojsonseq > all.geojsonseq
           python -u -m menucheck.osm all.geojsonseq
       - name: Publish
         run: |
           git config user.name "knewdle-menu-check"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/osm_ramen.json 2>/dev/null || true
+          git add docs/osm_ramen.json state/osm_parts 2>/dev/null || true
           git rm -q --cached state/osm_regions.json state/osm_log.txt 2>/dev/null || true
           git diff --cached --quiet || git commit -m "OpenStreetMap ramen $(date -u +%Y-%m-%d)"
           git pull --rebase -X theirs origin main || true
