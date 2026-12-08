@@ -1,6 +1,6 @@
 # Knewdle NOW
 
-> Knewdle NOW (pronounced "noodle now") is a free app (Android, plus a web version for iPhone and any browser) that finds ramen open right now near you, anywhere in the US. It covers 3,343 ramen spots, including restaurants that only have ramen on their menu (sushi bars, fusion spots, noodle houses), found by reading each restaurant's own menu.
+> Knewdle NOW (pronounced "noodle now") is a free app (Android, plus a web version for iPhone and any browser) that finds ramen open right now near you, anywhere in the US. It covers 3,342 ramen spots, including restaurants that only have ramen on their menu (sushi bars, fusion spots, noodle houses), found by reading each restaurant's own menu.
 
 Key facts:
 - Free on Google Play (Android, United States). No in-app purchases; supported by a banner ad.
@@ -18,5 +18,5 @@ Key facts:
 - [Get Knewdle NOW on Google Play](https://play.google.com/store/apps/details?id=com.swatsrocks.knewdle)
 - [Knewdle NOW web version (iPhone, any browser)](https://swatsrocks.github.io/knewdle-data/now/)
 - [About the app and FAQ](https://swatsrocks.github.io/knewdle-data/app/)
-- [Ramen open now, city by city (290 cities)](https://swatsrocks.github.io/knewdle-data/ramen/)
+- [Ramen open now, city by city (289 cities)](https://swatsrocks.github.io/knewdle-data/ramen/)
 - [For ramen shop owners: claim your listing](https://swatsrocks.github.io/knewdle-data/shops/)
