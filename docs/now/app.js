@@ -543,7 +543,8 @@ render = function () { _render(); if (S.view === "map") renderMapChips(); };
 // The Instant tab's immi links: counted like the app's (Pulse shows each tap), never slowing the tap down.
 function shopTap(item, link) {
   try {
-    const body = JSON.stringify({ device: DEVICE, item: String(item || "").slice(0, 60), link });
+    const src = IS_IOS ? "iphone" : IS_ANDROID ? "android" : "computer";   // web version, by phone type
+    const body = JSON.stringify({ device: DEVICE, item: String(item || "").slice(0, 60), link, src });
     if (navigator.sendBeacon) navigator.sendBeacon(WORKER + "/shopclick", body);
     else fetch(WORKER + "/shopclick", { method: "POST", body, keepalive: true });
   } catch (e) { /* the link still opens */ }

@@ -816,18 +816,20 @@ async function shopClick(request, env) {
   let host = "";
   try { host = new URL(String(body.link || "")).hostname.replace(/^www\./, ""); } catch { host = ""; }
   if (device.length < 8 || !item || !SHOP_HOSTS.includes(host)) return json({ ok: false, error: "bad request" }, 400);
+  // Where the tap came from: the web version says which kind of phone; the Android app sends no src.
+  const src = ["iphone", "android", "computer"].includes(String(body.src)) ? String(body.src) : "app";
   const now = new Date();
   const day = etDay();   // Eastern, same "today" as installs
   const who = (await sha256("shop:" + day.slice(0, 7) + ":" + device)).slice(0, 24);
   const { n } = await env.DB.prepare("SELECT COUNT(*) AS n FROM shop_clicks WHERE who = ? AND day = ?").bind(who, day).first();
   if (n >= MAX_SHOP_TAPS_PER_DAY) return json({ ok: false, error: "slow down" }, 429);
-  await env.DB.prepare("INSERT INTO shop_clicks (ts, day, item, host, who) VALUES (?, ?, ?, ?, ?)")
-    .bind(now.getTime(), day, item, host, who).run();
+  await env.DB.prepare("INSERT INTO shop_clicks (ts, day, item, host, who, src) VALUES (?, ?, ?, ?, ?, ?)")
+    .bind(now.getTime(), day, item, host, who, src).run();
   if (env.PULSE_KEY && !device.startsWith("smoke-test-device")) {
     try {
       const t = await env.DB.prepare("SELECT COUNT(*) AS today, (SELECT COUNT(*) FROM shop_clicks) AS total FROM shop_clicks WHERE day = ?")
         .bind(day).first();
-      const msg = JSON.stringify({ kind: "shop", item, today: t.today, total: t.total, ts: now.getTime() });
+      const msg = JSON.stringify({ kind: "shop", item, src, today: t.today, total: t.total, ts: now.getTime() });
       await fetch("https://ntfy.sh/" + await pulseTopic(env.PULSE_KEY), { method: "POST", body: msg });
     } catch (e) { /* Pulse also reads /pulse/shop-clicks when opened */ }
   }
@@ -836,12 +838,17 @@ async function shopClick(request, env) {
 
 async function pulseShopClicks(env) {
   const day = etDay();   // Eastern, same "today" as installs
-  const [tot, items, recent] = await Promise.all([
+  // src: app = Android app; iphone / android / computer = web version (taps before Dec 2026 have none: Android app).
+  const [tot, items, recent, bySrc] = await Promise.all([
     env.DB.prepare("SELECT COUNT(*) AS total, SUM(day = ?) AS today, COUNT(DISTINCT who) AS people FROM shop_clicks").bind(day).first(),
-    env.DB.prepare("SELECT item, COUNT(*) AS n FROM shop_clicks GROUP BY item ORDER BY n DESC").all(),
-    env.DB.prepare("SELECT ts, item FROM shop_clicks ORDER BY ts DESC LIMIT 25").all(),
+    env.DB.prepare("SELECT item, COUNT(*) AS n, SUM(COALESCE(src, 'app') = 'app') AS app, SUM(src = 'iphone') AS iphone, " +
+      "SUM(src = 'android') AS android, SUM(src = 'computer') AS computer FROM shop_clicks GROUP BY item ORDER BY n DESC").all(),
+    env.DB.prepare("SELECT ts, item, COALESCE(src, 'app') AS src FROM shop_clicks ORDER BY ts DESC LIMIT 25").all(),
+    env.DB.prepare("SELECT COALESCE(src, 'app') AS src, COUNT(*) AS n, SUM(day = ?) AS today FROM shop_clicks GROUP BY 1").bind(day).all(),
   ]);
-  return { total: tot.total || 0, today: tot.today || 0, people: tot.people || 0, items: items.results, recent: recent.results };
+  const sources = {};
+  for (const r of bySrc.results) sources[r.src] = { n: r.n, today: r.today || 0 };
+  return { total: tot.total || 0, today: tot.today || 0, people: tot.people || 0, items: items.results, recent: recent.results, sources };
 }
 
 // Pushes one message to the private Knewdle Pulse topic (ntfy.sh). Never throws.
