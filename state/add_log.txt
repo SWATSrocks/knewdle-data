@@ -1,42 +1,45 @@
-Vouched shops: 6
+Vouched shops: 7
   (vouched: 0s)
 {
-  "generated": "2026-11-23",
-  "published": 1427,
+  "generated": "2026-12-11",
+  "published": 1431,
   "by_way_found": {
-    "web": 8,
-    "chain": 60,
-    "hall": 11,
-    "noodle": 87,
-    "site": 52,
+    "web": 9,
+    "chain": 61,
+    "hall": 10,
+    "noodle": 86,
+    "site": 53,
     "name": 16,
     "brand": 2,
-    "fsq": 1191,
+    "fsq": 1194,
     "not ramen (hidden)": 2
   },
   "vouched": {
-    "published": 6
+    "published": 7
   }
 }
 Added by hand: 1 website(s)
-  reading 0 of them this run
-  (web: 0s)
+  reading 1 of them this run
+  🍜 mrtokyopremium.com: Mr. Tokyo Premium: Endless Sushi • Ramen • Hibachi • Sake (1 location(s))
+  (web: 1s)
 {
-  "generated": "2026-11-23",
-  "published": 1427,
+  "generated": "2026-12-11",
+  "published": 1431,
   "by_way_found": {
-    "web": 8,
-    "chain": 60,
-    "hall": 11,
-    "noodle": 87,
-    "site": 52,
+    "web": 9,
+    "chain": 61,
+    "hall": 10,
+    "noodle": 86,
+    "site": 53,
     "name": 16,
     "brand": 2,
-    "fsq": 1191,
+    "fsq": 1194,
     "not ramen (hidden)": 2
   },
   "vouched": {
-    "published": 6
+    "published": 7
   },
-  "web": {}
+  "web": {
+    "ok": 1
+  }
 }
