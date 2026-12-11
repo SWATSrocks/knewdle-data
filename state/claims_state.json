@@ -4,7 +4,7 @@
   "bentenramen.com": "2026-12-05",
   "moonskoreankitchen.com": "2026-10-21",
   "ninjaramen.com": "2026-12-02",
-  "eastwest-connection.com": "2026-12-04",
+  "eastwest-connection.com": "2026-12-11",
   "jingyanrestaurant.com": "2026-11-09"
  },
  "site_health": {
@@ -2441,8 +2441,8 @@
   "kpwestside.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "dragonwarriorrs.com": {
    "bad": "down",
@@ -2459,8 +2459,8 @@
   "thejaramen.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "order.hanabifl.com": {
    "bad": "dns",
@@ -2471,8 +2471,8 @@
   "jaramenutc.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "oksumiramenbar.com": {
    "bad": "down",
@@ -2513,8 +2513,8 @@
   "ikkyuramenandboba.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "teriyakibowl.me": {
    "bad": "dns",
@@ -2555,8 +2555,8 @@
   "thewhetnoodle.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "gogosushisd.com": {
    "bad": "down",
@@ -2579,8 +2579,8 @@
   "orientalhouseyumaaz.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "jy-ramen.com": {
    "bad": "dns",
@@ -2693,8 +2693,8 @@
   "nishipokeramen.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "sopitaramen.com": {
    "bad": "dns",
@@ -2705,8 +2705,8 @@
   "qinwestnoodleca.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "leesluckywok.com": {
    "bad": "dns",
@@ -2735,8 +2735,8 @@
   "thebrokenrice.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "shanxidatangtogo.com": {
    "bad": "dns",
@@ -2771,26 +2771,26 @@
   "woksdelinorwalk.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "ramenbyomae.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "sunramen.net": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "curryandnoodlehouse.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "ordertareramenya.com": {
    "bad": "dns",
@@ -2813,14 +2813,14 @@
   "okawasushiandramen.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "umaichiramen.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "masaramenrestaurant.com": {
    "bad": "dns",
@@ -2873,8 +2873,8 @@
   "mrricela.com": {
    "bad": "parked",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "harujapanesebaldwinpark.com": {
    "bad": "down",
@@ -2897,20 +2897,20 @@
   "crispyporkgangexpress.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "mackysnoodle.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "againcafe.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "modanramen.com": {
    "bad": "down",
@@ -2951,8 +2951,8 @@
   "orderhunanexpressaz.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "origamiramenbar.com": {
    "bad": "down",
@@ -2969,14 +2969,14 @@
   "dorihandrollandramen.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "noodleandriceaz.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "sushiramengo.com": {
    "bad": "down",
@@ -3011,20 +3011,20 @@
   "phoso1irvine.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "101noodleexpresstogo.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "noodologyus.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "ludingjiricenoodle.com": {
    "bad": "dns",
@@ -3065,8 +3065,8 @@
   "naoramen.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "sakuragastonia.com": {
    "bad": "down",
@@ -3113,8 +3113,8 @@
   "ducchuong529.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "izarobata.com": {
    "bad": "dns",
@@ -3245,8 +3245,8 @@
   "hiroramenteabarga.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "qingmunoodles.com": {
    "bad": "down",
@@ -3341,8 +3341,8 @@
   "kanjisushiandramen.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "genkiramen.com": {
    "bad": "dns",
@@ -3359,8 +3359,8 @@
   "ramenkobowaraku.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "nudoru.net": {
    "bad": "dns",
@@ -3377,8 +3377,8 @@
   "sanfranciscojapaneserestaurant.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "oaklandfoodtogo.com": {
    "bad": "dns",
@@ -3401,8 +3401,8 @@
   "restaurant.bestfood.today": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "noodlemesf.com": {
    "bad": "dns",
@@ -3467,8 +3467,8 @@
   "porcoramensanjose.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "pleasantontaiwanesebeefnoodles.com": {
    "bad": "dns",
@@ -3485,8 +3485,8 @@
   "newtungkeenoodle.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "momdumplingsca.com": {
    "bad": "dns",
@@ -3539,8 +3539,8 @@
   "asahiramenandizakaya.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "maruramenbars.com": {
    "bad": "down",
@@ -3599,8 +3599,8 @@
   "honramen.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "pho88lv.com": {
    "bad": "dns",
@@ -3647,8 +3647,8 @@
   "kungfunoodlenv.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "kaishosushiramenlasvegas.myrestaurantpage.website": {
    "bad": "dns",
@@ -3659,14 +3659,14 @@
   "menyamusashi205.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "thaiontapfolsom.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "phonmorfolsom.com": {
    "bad": "dns",
@@ -3683,8 +3683,8 @@
   "bambu.restaurant": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "orderkoiramenprovo.com": {
    "bad": "dns",
@@ -3707,8 +3707,8 @@
   "samurainoodleutah.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "tonkotsu.us": {
    "bad": "down",
@@ -3737,8 +3737,8 @@
   "sawadee1.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "airamenizakaya.com": {
    "bad": "dns",
@@ -3767,8 +3767,8 @@
   "wew.tampdx.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "redrock.sclv.com": {
    "bad": "down",
@@ -3803,8 +3803,8 @@
   "chinacafewa.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "krittikas.com": {
    "bad": "dns",
@@ -3839,8 +3839,8 @@
   "kokororamentogo.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "umamiramencda.com": {
    "bad": "dns",
@@ -3917,8 +3917,8 @@
   "okaramenco.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "ramengreenwoodvillage.com": {
    "bad": "dns",
@@ -3941,8 +3941,8 @@
   "thenoodlefreshexpress.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "tycoonramen.com": {
    "bad": "dns",
@@ -4001,8 +4001,8 @@
   "sushipartyatmissouri.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "migiakc.com": {
    "bad": "dns",
@@ -4025,8 +4025,8 @@
   "arvadasasukeramen.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "ramenstar.com": {
    "bad": "dns",
@@ -4067,14 +4067,14 @@
   "zenramenmadison.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "namidekalbil.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "minneapolis.ichiddo.com": {
    "bad": "down",
@@ -4169,8 +4169,8 @@
   "phonoodledownersreviews.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "hotpandumplings.com": {
    "bad": "dns",
@@ -4235,8 +4235,8 @@
   "noodlezone.net": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "phoxeluachicago.com": {
    "bad": "dns",
@@ -4319,8 +4319,8 @@
   "arakiramen.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "kajikenus.com": {
    "bad": "down",
@@ -4349,8 +4349,8 @@
   "ramenfactory42.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "taanramen.com": {
    "bad": "dns",
@@ -4361,8 +4361,8 @@
   "zenhouseberryviile.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "handpullnoodle.com": {
    "bad": "down",
@@ -4421,8 +4421,8 @@
   "hokkaidogreece.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "ramenherovirginiabeach.com": {
    "bad": "dns",
@@ -4463,8 +4463,8 @@
   "ramenbarphilly.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "wilhubpa.com": {
    "bad": "dns",
@@ -4493,8 +4493,8 @@
   "noodlebarnyc.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "danielramen.com": {
    "bad": "dns",
@@ -4523,8 +4523,8 @@
   "happychinapa.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "thenoodlehouse.us": {
    "bad": "dns",
@@ -4535,14 +4535,14 @@
   "orderxianflavor.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "orderramenshoppunj.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "99noodlevillage.com": {
    "bad": "dns",
@@ -4583,8 +4583,8 @@
   "dengji2.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "yiwanmen-cq.com": {
    "bad": "dns",
@@ -4661,8 +4661,8 @@
   "sanshiricenoodles.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "hakatalivingstonnj.com": {
    "bad": "dns",
@@ -4679,14 +4679,14 @@
   "7doorsdown.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "orderwokitc.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "narutoramenexpressnyc.com": {
    "bad": "dns",
@@ -4709,20 +4709,20 @@
   "mtr-ramen.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "teriyakibowl.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "raijinramenhouseny.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "riceball-omsb.com": {
    "bad": "dns",
@@ -4793,8 +4793,8 @@
   "amazingmrramen.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "suirennyc.com": {
    "bad": "dns",
@@ -4805,8 +4805,8 @@
   "momoramenus.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "zoujilanzhouramen.com": {
    "bad": "dns",
@@ -4817,8 +4817,8 @@
   "orderhiexpressthai.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "kankisushi.com": {
    "bad": "down",
@@ -4877,14 +4877,14 @@
   "onepieceramenny.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "redmountainnoodlehouse.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "lambnoodlesoup.com": {
    "bad": "dns",
@@ -4925,14 +4925,14 @@
   "thetheothaibistro.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "misoramenhibachitogo.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "thaianatogo.com": {
    "bad": "dns",
@@ -4955,8 +4955,8 @@
   "ordertdvietnampalacect.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "funjunoodlebar.com": {
    "bad": "down",
@@ -4979,8 +4979,8 @@
   "pandathomaston.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "yorkstreetnoodlehouse.com": {
    "bad": "down",
@@ -5009,8 +5009,8 @@
   "yokohamanoho.com": {
    "bad": "parked",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "asiananoodleshop.com": {
    "bad": "down",
@@ -5027,8 +5027,8 @@
   "shinhakataramen.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "wensnoodle.com": {
    "bad": "dns",
@@ -5039,8 +5039,8 @@
   "ultraspicyhousemalden.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "amateras-ramen.com": {
    "bad": "down",
@@ -5063,8 +5063,8 @@
   "momoyoramenhampton.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "buyarestaurants.com": {
    "bad": "down",
@@ -5129,8 +5129,8 @@
   "kinarisushiandnoodle.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "gardengroveramen.com": {
    "bad": "dns",
@@ -5147,14 +5147,14 @@
   "ajisenasiancuisine.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "funbowlramen.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "u-ramen.com": {
    "bad": "dns",
@@ -5177,8 +5177,8 @@
   "ichicoroimoto.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "ichiyaramen.com": {
    "bad": "dns",
@@ -5189,8 +5189,8 @@
   "setsunainoodles.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "nationalcityramen.com": {
    "bad": "down",
@@ -5231,8 +5231,8 @@
   "tigerdentx.com": {
    "bad": "dns",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "ramenracine.com": {
    "bad": "down",
@@ -5261,8 +5261,8 @@
   "nagoyarestaurantma.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "hollywoodsushila.com": {
    "bad": "dns",
@@ -5285,8 +5285,8 @@
   "karakatta.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "taisho-bistro.com": {
    "bad": "down",
@@ -5303,8 +5303,8 @@
   "ramenkatsu.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "brothersnoodlebar.com": {
    "bad": "dns",
@@ -5321,8 +5321,8 @@
   "shokudoramen.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "wowsushi.net": {
    "bad": "dns",
@@ -5333,14 +5333,14 @@
   "ronincafeandramen.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "monarchnoodles.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "ishi-ishi.com": {
    "bad": "dns",
@@ -5363,8 +5363,8 @@
   "fireandricebaltimore.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "pokemenopelika.com": {
    "bad": "down",
@@ -5375,14 +5375,14 @@
   "tokyohousetb.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "orderjjbistrowheaton.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "izakayaoyazi.com": {
    "bad": "dns",
@@ -5393,8 +5393,8 @@
   "nomnomthaico.com": {
    "bad": "down",
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "n": 1
+   "last": "2026-12-11",
+   "n": 2
   },
   "eurasiasushiaustin.com": {
    "bad": "down",
@@ -5447,14 +5447,14 @@
   "ichiramenil.com": {
    "bad": "down",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "smokehousebbqandramen.com": {
    "bad": "dns",
    "first": "2026-10-20",
-   "last": "2026-12-04",
-   "n": 9
+   "last": "2026-12-11",
+   "n": 10
   },
   "myramenco.net": {
    "bad": "dns",
@@ -5555,8 +5555,8 @@
   "mrtakaramen.net": {
    "bad": "down",
    "first": "2026-10-21",
-   "last": "2026-12-04",
-   "n": 8
+   "last": "2026-12-11",
+   "n": 9
   },
   "ramentaka.org": {
    "bad": "dns",
@@ -5573,14 +5573,14 @@
   "aikisushiandramenco.com": {
    "bad": "down",
    "first": "2026-10-21",
-   "last": "2026-12-04",
-   "n": 8
+   "last": "2026-12-11",
+   "n": 9
   },
   "tenhoramen.com": {
    "bad": "down",
    "first": "2026-10-21",
-   "last": "2026-12-04",
-   "n": 8
+   "last": "2026-12-11",
+   "n": 9
   },
   "urbowls.com": {
    "bad": "dns",
@@ -5675,8 +5675,8 @@
   "homiyaramennoodle.com": {
    "bad": "down",
    "first": "2026-10-21",
-   "last": "2026-12-04",
-   "n": 8
+   "last": "2026-12-11",
+   "n": 9
   },
   "centerstreetcollective.com": {
    "bad": "dns",
@@ -5705,8 +5705,8 @@
   "fujiyaramensushibartx.com": {
    "bad": "down",
    "first": "2026-10-21",
-   "last": "2026-12-04",
-   "n": 8
+   "last": "2026-12-11",
+   "n": 9
   },
   "kokororamennc.com": {
    "bad": "down",
@@ -5729,20 +5729,20 @@
   "tokyo8hobart.com": {
    "bad": "down",
    "first": "2026-10-21",
-   "last": "2026-12-04",
-   "n": 8
+   "last": "2026-12-11",
+   "n": 9
   },
   "piranhakillersushi.com": {
    "bad": "down",
    "first": "2026-10-21",
-   "last": "2026-12-04",
-   "n": 8
+   "last": "2026-12-11",
+   "n": 9
   },
   "ramentakagi.com": {
    "bad": "down",
    "first": "2026-10-21",
-   "last": "2026-12-04",
-   "n": 8
+   "last": "2026-12-11",
+   "n": 9
   },
   "tokyoya-ramen.com": {
    "bad": "down",
@@ -5753,8 +5753,8 @@
   "koiramenandsushi.com": {
    "bad": "down",
    "first": "2026-10-21",
-   "last": "2026-12-04",
-   "n": 8
+   "last": "2026-12-11",
+   "n": 9
   },
   "phonconline.com": {
    "bad": "dns",
@@ -5771,14 +5771,14 @@
   "order.rokaruramen.com": {
    "bad": "dns",
    "first": "2026-10-30",
-   "last": "2026-12-04",
-   "n": 6
+   "last": "2026-12-11",
+   "n": 7
   },
   "bennythaiil.com": {
    "bad": "down",
    "first": "2026-10-23",
-   "last": "2026-12-04",
-   "n": 7
+   "last": "2026-12-11",
+   "n": 8
   },
   "rollarolls.com": {
    "bad": "down",
@@ -5909,8 +5909,8 @@
   "ramenx2.com": {
    "bad": "dns",
    "first": "2026-10-30",
-   "last": "2026-12-04",
-   "n": 6
+   "last": "2026-12-11",
+   "n": 7
   },
   "chinachen.org": {
    "bad": "down",
@@ -5921,8 +5921,8 @@
   "makiexpress.tripod.com": {
    "bad": "dns",
    "first": "2026-10-30",
-   "last": "2026-12-04",
-   "n": 6
+   "last": "2026-12-11",
+   "n": 7
   },
   "ramennakamura.com": {
    "bad": "down",
@@ -6437,74 +6437,74 @@
   "tanto-hawaii.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "yamaguchiramen.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "mingsthing.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "hinodeyaramen.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "noodlehouse88.com": {
    "bad": "dns",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "thephoshack.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "nokaramen.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "toshsramen.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "kayosramen.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "terakawaramennj.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "zayaramen.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "apramen.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "kazumirestaurant.com": {
    "bad": "down",
@@ -6599,14 +6599,14 @@
   "rocnramen.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "matsunokiramen.com": {
    "bad": "down",
    "first": "2026-11-06",
-   "last": "2026-12-04",
-   "n": 5
+   "last": "2026-12-11",
+   "n": 6
   },
   "daiichiramenhawaii.com": {
    "bad": "down",
@@ -7169,38 +7169,38 @@
   "tastynoodlehouseirvine.com": {
    "bad": "down",
    "first": "2026-11-13",
-   "last": "2026-12-04",
-   "n": 4
+   "last": "2026-12-11",
+   "n": 5
   },
   "hibachiakron.com": {
    "bad": "down",
    "first": "2026-11-13",
-   "last": "2026-12-04",
-   "n": 4
+   "last": "2026-12-11",
+   "n": 5
   },
   "kyotobrooklyn.net": {
    "bad": "down",
    "first": "2026-11-13",
-   "last": "2026-12-04",
-   "n": 4
+   "last": "2026-12-11",
+   "n": 5
   },
   "sushitimeny.com": {
    "bad": "down",
    "first": "2026-11-13",
-   "last": "2026-12-04",
-   "n": 4
+   "last": "2026-12-11",
+   "n": 5
   },
   "senzunoodlebar.com": {
    "bad": "down",
    "first": "2026-11-13",
-   "last": "2026-12-04",
-   "n": 4
+   "last": "2026-12-11",
+   "n": 5
   },
   "misostillwater.com": {
    "bad": "down",
    "first": "2026-11-13",
-   "last": "2026-12-04",
-   "n": 4
+   "last": "2026-12-11",
+   "n": 5
   },
   "fujiramenscranton.kwickmenu.com": {
    "bad": "down",
@@ -7331,8 +7331,8 @@
   "locations.bdsgrill.com": {
    "bad": "dns",
    "first": "2026-11-20",
-   "last": "2026-12-04",
-   "n": 3
+   "last": "2026-12-11",
+   "n": 4
   },
   "monarchblackhawk.com": {
    "bad": "down",
@@ -7631,92 +7631,86 @@
   "gogobot.com": {
    "bad": "dns",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "ensokuramen.com": {
    "bad": "dns",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "101noodleexpress.net": {
    "bad": "dns",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
-  },
-  "thaiwokinandgo.com": {
-   "bad": "down",
-   "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "pho2806.wix.com": {
    "bad": "down",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "nashchickramen.com": {
    "bad": "dns",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "order.snackpass.co": {
    "bad": "down",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "ramennoodlevegas.com": {
    "bad": "dns",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "hotpotnoodlehouse.com": {
    "bad": "dns",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "ramenlv.com": {
    "bad": "down",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "fuwafranklin.com": {
    "bad": "dns",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "ajanoodle.com": {
-   "bad": "dns",
-   "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "bad": "down",
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "n": 1
   },
   "eightramen.com": {
    "bad": "dns",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "rcramen.com": {
    "bad": "dns",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "ramengaga.com": {
    "bad": "down",
    "first": "2026-11-27",
-   "last": "2026-12-04",
-   "n": 2
+   "last": "2026-12-11",
+   "n": 3
   },
   "tamagoramenbar.com": {
    "bad": "dns",
@@ -7916,59 +7910,11 @@
    "last": "2026-12-10",
    "n": 2
   },
-  "orlandojbc.com": {
-   "bad": "down",
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "n": 1
-  },
-  "koshiramen.com": {
-   "bad": "down",
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "n": 1
-  },
   "yonava.com": {
    "bad": "down",
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "n": 1
-  },
-  "sumomadison.com": {
-   "bad": "down",
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "n": 1
-  },
-  "toppujp.com": {
-   "bad": "down",
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "n": 1
-  },
-  "mikadonj.com": {
-   "bad": "down",
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "n": 1
-  },
-  "theumauma.com": {
-   "bad": "down",
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "n": 1
-  },
-  "sushikomachi.com": {
-   "bad": "down",
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "n": 1
-  },
-  "saikyokitchen.com": {
-   "bad": "down",
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "n": 1
+   "last": "2026-12-11",
+   "n": 2
   },
   "kokoramenpoke.com": {
    "bad": "down",
@@ -8256,6 +8202,54 @@
    "bad": "down",
    "first": "2026-12-10",
    "last": "2026-12-10",
+   "n": 1
+  },
+  "elcharlatan.com": {
+   "bad": "down",
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "n": 1
+  },
+  "hiroramen.com": {
+   "bad": "down",
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "n": 1
+  },
+  "thesushitable.com": {
+   "bad": "down",
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "n": 1
+  },
+  "ramenya509.com": {
+   "bad": "parked",
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "n": 1
+  },
+  "mrznoodlehouse.com": {
+   "bad": "down",
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "n": 1
+  },
+  "daihachinyc.com": {
+   "bad": "dns",
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "n": 1
+  },
+  "rockandrollsushi.com": {
+   "bad": "down",
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "n": 1
+  },
+  "kameyaramen.com": {
+   "bad": "down",
+   "first": "2026-12-11",
+   "last": "2026-12-11",
    "n": 1
   }
  },
@@ -8602,7 +8596,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "seoulvibez.com": {
    "w": [
@@ -9113,7 +9107,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "palanishawaiinoodles.com": {
    "w": [
@@ -9151,7 +9145,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tastywingsnramen.com": {
    "w": [
@@ -9488,7 +9482,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-11-27"
+   "found": "2026-12-11"
   },
   "sakuramenonline.com": {
    "w": [
@@ -9574,7 +9568,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "misoramen-pokebar.com": {
    "w": [
@@ -9751,7 +9745,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tokio-ramen.netlify.app": {
    "w": [
@@ -9928,7 +9922,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "butasd.com": {
    "w": [
@@ -10408,7 +10402,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "joyeesdumpling.com": {
    "w": [
@@ -11553,7 +11547,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "guramenlongbeach.com": {
    "w": [
@@ -12720,7 +12714,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "isshin.us": {
    "w": [
@@ -13493,7 +13487,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "magurosushi.net": {
    "w": [
@@ -13824,7 +13818,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yangnoodlehouseca.com": {
    "w": [
@@ -13867,7 +13861,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "akisushi.kwickmenu.com": {
    "w": [
@@ -14274,7 +14268,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yoshipearland.com": {
    "w": [
@@ -14494,7 +14488,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ichiru.kwickmenu.com": {
    "w": [
@@ -14638,7 +14632,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ajirobata.com": {
    "w": [
@@ -15253,7 +15247,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushigardenjax.com": {
    "w": [
@@ -15985,7 +15979,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tsuyoiramenbossier.kwickmenu.com": {
    "w": [
@@ -16100,7 +16094,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tigerramenjapan.com": {
    "w": [
@@ -16330,7 +16324,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "33ramenpickup.com": {
    "w": [
@@ -16942,7 +16936,7 @@
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "taiyoramensushi.com": {
    "w": [
@@ -17258,7 +17252,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "serramontecenter.com": {
    "w": [
@@ -18269,7 +18263,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "eightyeightsushi.com": {
    "w": [
@@ -18585,7 +18579,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kyotoramenlivermore.kwickmenu.com": {
    "w": [
@@ -18633,7 +18627,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "katanayaca.com": {
    "w": [
@@ -18863,7 +18857,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "noodletheory.com": {
    "w": [
@@ -18987,7 +18981,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "susukinoramen.com": {
    "w": [
@@ -19261,7 +19255,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "westsacramentopokebowl.com": {
    "w": [
@@ -19928,7 +19922,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "noodlekingnv.com": {
    "w": [
@@ -20254,7 +20248,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "koiramensushi.com": {
    "w": [
@@ -20877,7 +20871,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ibendoo.com": {
    "w": [
@@ -20925,7 +20919,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kennysnoodleor.com": {
    "w": [
@@ -21107,7 +21101,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "thongthairestaurant.com": {
    "w": [
@@ -21231,7 +21225,7 @@
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "engimonoramendimsumfederalway.com": {
    "w": [
@@ -22065,7 +22059,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "hotpotramenhouse.com": {
    "w": [
@@ -22189,7 +22183,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tomisushiramen.com": {
    "w": [
@@ -24419,7 +24413,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ahisushine.com": {
    "w": [
@@ -24918,7 +24912,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "taigunoodles.com": {
    "w": [
@@ -25850,7 +25844,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kyotoramenclarksville.com": {
    "w": [
@@ -25946,7 +25940,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "komugiramen.com": {
    "w": [
@@ -26348,7 +26342,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ramenray.com": {
    "w": [
@@ -27763,7 +27757,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "musashiyaramen.com": {
    "w": [
@@ -27920,7 +27914,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ramendobotogo.com": {
    "w": [
@@ -28026,7 +28020,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tanpoporamen.com": {
    "w": [
@@ -28453,7 +28447,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "mikamichicago.com": {
    "w": [
@@ -28726,7 +28720,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yobapoke.com": {
    "w": [
@@ -28774,7 +28768,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "katoramen.com": {
    "w": [
@@ -29037,7 +29031,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "zhenrameneastlansing.com": {
    "w": [
@@ -29080,7 +29074,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "edo-lounge.com": {
    "w": [
@@ -29360,7 +29354,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yamenoodles.com": {
    "w": [
@@ -29654,7 +29648,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ahhanoodles.com": {
    "w": [
@@ -30416,7 +30410,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "oishiiva.com": {
    "w": [
@@ -30646,7 +30640,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "pholiciouswoodbridge.com": {
    "w": [
@@ -31038,7 +31032,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "akiradc.com": {
    "w": [
@@ -31450,7 +31444,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "akiraramenbaltimore.com": {
    "w": [
@@ -31842,7 +31836,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "harukocraftramen.com": {
    "w": [
@@ -34711,7 +34705,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "teppenramen.com": {
    "w": [
@@ -34749,7 +34743,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "mettra.net": {
    "w": [
@@ -34986,7 +34980,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "mizu940.com": {
    "w": [
@@ -35179,7 +35173,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "hanamarumart.us": {
    "w": [
@@ -35409,7 +35403,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "flavorabowl.com": {
    "w": [
@@ -35495,7 +35489,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ichiddowappingers.com": {
    "w": [
@@ -35784,7 +35778,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "takumiramenmonroe.kwickmenu.com": {
    "w": [
@@ -35827,7 +35821,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "xramenfairfield.com": {
    "w": [
@@ -38078,7 +38072,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "jskoreanfood.com": {
    "w": [
@@ -38436,7 +38430,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-11-27"
+   "found": "2026-12-11"
   },
   "esushibar.com": {
    "w": [
@@ -38819,7 +38813,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "morimotoasia.com": {
    "w": [
@@ -39011,7 +39005,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sohosushi.com": {
    "w": [
@@ -39122,7 +39116,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushichefusa.com": {
    "w": [
@@ -39815,7 +39809,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "senzunoodlebar.com": {
    "w": [
@@ -39977,7 +39971,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "umijapaneserestaurant.com": {
    "w": [
@@ -42180,7 +42174,7 @@
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sapporosa.com": {
    "w": [
@@ -42491,7 +42485,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sakesushisa.com": {
    "w": [
@@ -42582,7 +42576,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "fujimarblefalls.com": {
    "w": [
@@ -42648,7 +42642,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sotoaustin.com": {
    "w": [
@@ -42744,7 +42738,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "theyasumihouse.com": {
    "w": [
@@ -42835,7 +42829,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "fatdragonatx.com": {
    "w": [
@@ -43152,7 +43146,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "pokestopfw.com": {
    "w": [
@@ -43495,7 +43489,7 @@
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "theshojin.com": {
    "w": [
@@ -44336,7 +44330,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "nori805.com": {
    "w": [
@@ -44422,7 +44416,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kazuyasushimoorpark.com": {
    "w": [
@@ -44819,7 +44813,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "whatthefishsushi.com": {
    "w": [
@@ -44910,7 +44904,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "jinsdiningusa.com": {
    "w": [
@@ -45069,7 +45063,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ryusushitemecula.com": {
    "w": [
@@ -45663,7 +45657,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tokyo-stop.com": {
    "w": [
@@ -45749,7 +45743,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "namisushibar.com": {
    "w": [
@@ -46411,7 +46405,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "chanchanfoodhouse.com": {
    "w": [
@@ -46605,7 +46599,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ramen-sushi.com": {
    "w": [
@@ -47196,7 +47190,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "umisushi.kwickmenu.com": {
    "w": [
@@ -47312,7 +47306,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "katarobata.com": {
    "w": [
@@ -47584,7 +47578,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushimizunewiberia.com": {
    "w": [
@@ -47949,7 +47943,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "origaminola.com": {
    "w": [
@@ -48612,7 +48606,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ukiyosavannah.com": {
    "w": [
@@ -48645,7 +48639,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sanyakoreanbbq.com": {
    "w": [
@@ -48838,7 +48832,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "mizugardencityga.com": {
    "w": [
@@ -49261,7 +49255,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "wickedbao.com": {
    "w": [
@@ -49812,7 +49806,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "otsukaramenal.com": {
    "w": [
@@ -49898,7 +49892,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sensusushibar.com": {
    "w": [
@@ -50195,7 +50189,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushithaiofwarnerrobins.com": {
    "w": [
@@ -50736,7 +50730,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushiosawa.online": {
    "w": [
@@ -50937,7 +50931,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "enzosushisteak.com": {
    "w": [
@@ -51157,7 +51151,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "zestoncantonstreet.com": {
    "w": [
@@ -51358,7 +51352,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "makisushibistro.com": {
    "w": [
@@ -51965,7 +51959,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "omasushisf.com": {
    "w": [
@@ -52767,7 +52761,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "migatofu.com": {
    "w": [
@@ -52921,7 +52915,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "gotkoryosushi.com": {
    "w": [
@@ -53496,7 +53490,7 @@
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "visitred88.com": {
    "w": [
@@ -53727,7 +53721,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "akirabistro.com": {
    "w": [
@@ -53861,7 +53855,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "izakaya-an.com": {
    "w": [
@@ -55240,7 +55234,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "koyoteslc.com": {
    "w": [
@@ -56019,7 +56013,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yamasushiportland.com": {
    "w": [
@@ -57202,7 +57196,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ordermikouteriyaki.com": {
    "w": [
@@ -58264,7 +58258,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "dozosushico.com": {
    "w": [
@@ -58316,7 +58310,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "pokeco8.com": {
    "w": [
@@ -58509,7 +58503,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "chueyfus.com": {
    "w": [
@@ -58600,7 +58594,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "rockyyamasushi.com": {
    "w": [
@@ -58643,7 +58637,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "fujiyamasushi.com": {
    "w": [
@@ -59401,7 +59395,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kokoromaki.com": {
    "w": [
@@ -59530,7 +59524,7 @@
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "jinzenstl.com": {
    "w": [
@@ -59831,7 +59825,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "mytokio.com": {
    "w": [
@@ -59927,7 +59921,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kaiyosushinebraska.com": {
    "w": [
@@ -60452,7 +60446,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "konomigrill.com": {
    "w": [
@@ -60520,7 +60514,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sakuragrandforks.com": {
    "w": [
@@ -61007,7 +61001,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sequoiamadison.com": {
    "w": [
@@ -62176,7 +62170,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "firebowlhibachiandsushi.com": {
    "w": [
@@ -62219,7 +62213,7 @@
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "southahan.com": {
    "w": [
@@ -64523,7 +64517,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kimura138.com": {
    "w": [
@@ -64672,7 +64666,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "mammothpoke.com": {
    "w": [
@@ -65261,7 +65255,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushipink.com": {
    "w": [
@@ -65347,7 +65341,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "zaabcornerlg.com": {
    "w": [
@@ -65608,7 +65602,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "hotsakesushibar.com": {
    "w": [
@@ -65684,7 +65678,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sankyusushi.com": {
    "w": [
@@ -65813,7 +65807,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yeowoosai.com": {
    "w": [
@@ -66903,7 +66897,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "atosushigr.com": {
    "w": [
@@ -68530,43 +68524,43 @@
     [
      [
       660,
-      1290
+      1270
      ]
     ],
     [
      [
       660,
-      1290
+      1270
      ]
     ],
     [
      [
       660,
-      1290
+      1270
      ]
     ],
     [
      [
       660,
-      1290
+      1270
      ]
     ],
     [
      [
       660,
-      1290
+      1270
      ]
     ],
     [
      [
       660,
-      1290
+      1270
      ]
     ],
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "thenoodlesmith.com": {
    "w": [
@@ -69111,7 +69105,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushinine.com": {
    "w": [
@@ -69159,7 +69153,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "barrave.com": {
    "w": [
@@ -69259,7 +69253,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "bobocafeva.com": {
    "w": [
@@ -69368,7 +69362,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sakurahibachiwv.com": {
    "w": [
@@ -69625,7 +69619,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "fuseboxlorton.com": {
    "w": [
@@ -69984,7 +69978,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "crystalbonsaisushirestaurant.com": {
    "w": [
@@ -70277,7 +70271,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "umayadc.com": {
    "w": [
@@ -70752,7 +70746,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "hwagaejangtuh.com": {
    "w": [
@@ -70886,7 +70880,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "hubktv.peblla.com": {
    "w": [
@@ -70934,7 +70928,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushijip.com": {
    "w": [
@@ -71068,7 +71062,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yukisushi.knacfolio.com": {
    "w": [
@@ -71212,7 +71206,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "fujisushioh.com": {
    "w": [
@@ -71303,7 +71297,7 @@
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "nanbanpgh.com": {
    "w": [
@@ -72299,7 +72293,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "theplatformz.com": {
    "w": [
@@ -72648,7 +72642,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "bubblefishpa.com": {
    "w": [
@@ -72696,7 +72690,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "emojiroll.com": {
    "w": [
@@ -73169,7 +73163,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "wasaibistro.com": {
    "w": [
@@ -74035,7 +74029,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "setagayany.com": {
    "w": [
@@ -75833,7 +75827,7 @@
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushiohayo.com": {
    "w": [
@@ -75970,7 +75964,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "mikugreenwich.com": {
    "w": [
@@ -76632,7 +76626,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushijinct.com": {
    "w": [
@@ -76782,7 +76776,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ginbanmamaroneck.com": {
    "w": [
@@ -76854,7 +76848,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "minsushi.net": {
    "w": [
@@ -77329,7 +77323,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kimsyamisushi.com": {
    "w": [
@@ -77425,7 +77419,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "fujiwoonsocket.com": {
    "w": [
@@ -77736,7 +77730,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "crazystonerestaurant.com": {
    "w": [
@@ -77834,7 +77828,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sagasushima.com": {
    "w": [
@@ -78125,7 +78119,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "usushibrookline.com": {
    "w": [
@@ -78241,7 +78235,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "shaburestaurant.com": {
    "w": [
@@ -78395,7 +78389,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-11-27"
+   "found": "2026-12-11"
   },
   "yoshis.net": {
    "w": [
@@ -78730,7 +78724,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "koungsushimart.com": {
    "w": [
@@ -78854,7 +78848,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "arincha.com": {
    "w": [
@@ -79031,7 +79025,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-11-27"
+   "found": "2026-12-11"
   },
   "kurosumikitchen.com": {
    "w": [
@@ -79160,7 +79154,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "noborestaurant.com": {
    "w": [
@@ -79397,48 +79391,48 @@
     [
      [
       660,
-      1230
+      1200
      ]
     ],
     [
      [
       660,
-      1230
+      1200
      ]
     ],
     [
      [
       660,
-      1230
+      1200
      ]
     ],
     [
      [
       660,
-      1230
+      1200
      ]
     ],
     [
      [
       660,
-      1260
+      1020
      ]
     ],
     [
      [
-      660,
-      1260
+      840,
+      1020
      ]
     ],
     [
      [
-      660,
-      1230
+      840,
+      1020
      ]
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tensukesushi.com": {
    "w": [
@@ -79615,7 +79609,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tokisushiramen.com": {
    "w": [
@@ -80281,7 +80275,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "zennoodlehousepittsburgh.com": {
    "w": [
@@ -80496,7 +80490,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "masamunejapan.com": {
    "w": [
@@ -80610,7 +80604,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "fushimifairbanksak.com": {
    "w": [
@@ -81053,7 +81047,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "musthavemenus.com": {
    "w": [
@@ -82066,7 +82060,7 @@
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "cleverramen.com": {
    "w": [
@@ -82114,7 +82108,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kamukura-waikiki.com": {
    "w": [
@@ -82402,7 +82396,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "surfnoodlebar.com": {
    "w": [
@@ -83874,7 +83868,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "hoyagrillramen.com": {
    "w": [
@@ -84317,7 +84311,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "summerramen.com": {
    "w": [
@@ -84532,7 +84526,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "zururamenhibachi.com": {
    "w": [
@@ -85148,7 +85142,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "agogosushi.com": {
    "w": [
@@ -85244,7 +85238,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yoichitx.com": {
    "w": [
@@ -85340,7 +85334,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ramenbistrotx.com": {
    "w": [
@@ -85522,7 +85516,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "mutekiramendfw.com": {
    "w": [
@@ -85637,7 +85631,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "88baobaotx.com": {
    "w": [
@@ -85925,7 +85919,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "akumahb.com": {
    "w": [
@@ -86356,7 +86350,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "jinyaweho.com": {
    "w": [
@@ -86548,7 +86542,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "providers.keckmedicine.org": {
    "w": [
@@ -87298,7 +87292,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kosukeramenonline.com": {
    "w": [
@@ -87758,7 +87752,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "matsukawasushi.com": {
    "w": [
@@ -87973,7 +87967,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "journeyramen.com": {
    "w": [
@@ -88027,7 +88021,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "boilga.com": {
    "w": [
@@ -88267,7 +88261,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "takumiramenms.com": {
    "w": [
@@ -88656,7 +88650,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "handmadedumplingsnoodles.com": {
    "w": [
@@ -88919,7 +88913,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "cocoramen.com": {
    "w": [
@@ -89043,7 +89037,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "shugetsu-ca.com": {
    "w": [
@@ -89249,7 +89243,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "umairamenhouse.com": {
    "w": [
@@ -90883,7 +90877,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "hikariramenwa.com": {
    "w": [
@@ -91017,7 +91011,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ramenseattle.com": {
    "w": [
@@ -91376,7 +91370,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "bigbiangtheory.com": {
    "w": [
@@ -91731,7 +91725,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ramenbowls.com": {
    "w": [
@@ -91759,7 +91753,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "xenthaiandramen.com": {
    "w": [
@@ -92147,7 +92141,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "bkkthaifoodlafayette.com": {
    "w": [
@@ -93147,7 +93141,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "zen-ramen.com": {
    "w": [
@@ -93491,7 +93485,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "eatfuji.com": {
    "w": [
@@ -93783,7 +93777,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "nomurestaurants.com": {
    "w": [
@@ -94475,7 +94469,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "lejeunepokeramen.com": {
    "w": [
@@ -94561,7 +94555,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yunoodlefairfax.com": {
    "w": [
@@ -94657,7 +94651,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "jibeichuanmd.com": {
    "w": [
@@ -94945,7 +94939,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "chopinnoodle.com": {
    "w": [
@@ -95084,7 +95078,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "antoneskitchen.com": {
    "w": [
@@ -95517,7 +95511,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "hipokeramen.com": {
    "w": [
@@ -95672,7 +95666,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kikosushiramen.com": {
    "w": [
@@ -96175,7 +96169,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ahilincroft.com": {
    "w": [
@@ -96347,7 +96341,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sakananj.com": {
    "w": [
@@ -97390,7 +97384,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kokorohouseoframen.com": {
    "w": [
@@ -97524,7 +97518,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "simplynoodlesnyc.com": {
    "w": [
@@ -97572,7 +97566,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "dunhuangnoodle.com": {
    "w": [
@@ -97696,7 +97690,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "linkthaibrooklyn.com": {
    "w": [
@@ -98573,7 +98567,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yokai-ramen.com": {
    "w": [
@@ -98740,7 +98734,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "akita-ramen.com": {
    "w": [
@@ -99021,7 +99015,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "seanskitchenkona.com": {
    "w": [
@@ -99654,7 +99648,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "noesushimiami.com": {
    "w": [
@@ -99745,7 +99739,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tonisushi.com": {
    "w": [
@@ -100826,7 +100820,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "chihirosushi.com": {
    "w": [
@@ -100869,7 +100863,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ebaesla.com": {
    "w": [
@@ -101167,7 +101161,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushigala.com": {
    "w": [
@@ -101838,7 +101832,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushicrushaz.com": {
    "w": [
@@ -102106,7 +102100,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "soboba.com": {
    "w": [
@@ -102700,7 +102694,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ilovenoodsnola.com": {
    "w": [
@@ -102728,7 +102722,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "jimotti.com": {
    "w": [
@@ -102954,7 +102948,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushirobata.com": {
    "w": [
@@ -104186,7 +104180,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "offthehookfb.com": {
    "w": [
@@ -104554,7 +104548,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-11-27"
+   "found": "2026-12-11"
   },
   "sohosushirancho.com": {
    "w": [
@@ -105551,7 +105545,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "peterskitchensilverdale.com": {
    "w": [
@@ -106294,7 +106288,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kabukisushikc.com": {
    "w": [
@@ -106380,7 +106374,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kyotoatedwardsville.com": {
    "w": [
@@ -106804,7 +106798,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "wasabiurbandale.com": {
    "w": [
@@ -107034,7 +107028,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "globalmarketfoodhall.com": {
    "w": [
@@ -107581,12 +107575,7 @@
       1230
      ]
     ],
-    [
-     [
-      720,
-      1290
-     ]
-    ],
+    [],
     [
      [
       720,
@@ -107600,8 +107589,8 @@
      ]
     ]
    ],
-   "how": "text2",
-   "found": "2026-12-04"
+   "how": "text",
+   "found": "2026-12-11"
   },
   "legacytokyo.com": {
    "w": [
@@ -108439,7 +108428,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushithaionline.com": {
    "w": [
@@ -108655,7 +108644,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "asianaracine.com": {
    "w": [
@@ -108757,7 +108746,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kotobukitoledo.com": {
    "w": [
@@ -109136,7 +109125,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "enoodlesonline.com": {
    "w": [
@@ -109357,7 +109346,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "nokusushi.com": {
    "w": [
@@ -109669,7 +109658,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ekibenbaltimore.com": {
    "w": [
@@ -109736,7 +109725,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yokaimedina.com": {
    "w": [
@@ -109832,7 +109821,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "thepacific.kitchen": {
    "w": [
@@ -109933,7 +109922,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "otanihudson.com": {
    "w": [
@@ -110311,7 +110300,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "morristown.sushiloungenj.com": {
    "w": [
@@ -110640,7 +110629,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "noodlelove.com": {
    "w": [
@@ -111105,7 +111094,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sakanbento-japaneseexpress.com": {
    "w": [
@@ -111609,7 +111598,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "im-sushi.com": {
    "w": [
@@ -111828,7 +111817,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "miraku-usa.com": {
    "w": [
@@ -111895,7 +111884,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "noodledoodles.net": {
    "w": [
@@ -112082,7 +112071,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "jasonsbbq.com": {
    "w": [
@@ -112694,7 +112683,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ramenhousenampaid.com": {
    "w": [
@@ -112886,7 +112875,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tenkaramen.com": {
    "w": [
@@ -113618,7 +113607,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ninjabowlxpresstogo.com": {
    "w": [
@@ -113909,7 +113898,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "osaesushiramenbistro.com": {
    "w": [
@@ -114230,7 +114219,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kipporamen.com": {
    "w": [
@@ -114512,7 +114501,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "koku-ramen.com": {
    "w": [
@@ -114742,7 +114731,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "toryumonarlington.com": {
    "w": [
@@ -115477,7 +115466,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ninjaramen2023.com": {
    "w": [
@@ -115573,7 +115562,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "bowlizakayagreeley.com": {
    "w": [
@@ -115621,7 +115610,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ichiddofranklin.com": {
    "w": [
@@ -116133,7 +116122,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kyuramendallas.com": {
    "w": [
@@ -116492,7 +116481,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tanakaramencollegestation.com": {
    "w": [
@@ -116959,8 +116948,8 @@
      ]
     ]
    ],
-   "how": "text2",
-   "found": "2026-12-04"
+   "how": "jsonld",
+   "found": "2026-12-11"
   },
   "housing.utexas.edu": {
    "w": [
@@ -117291,7 +117280,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "brightside.kitchen": {
    "w": [
@@ -117933,7 +117922,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "wabisabiramen.com": {
    "w": [
@@ -119111,7 +119100,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "misosushigrill.com": {
    "w": [
@@ -120997,7 +120986,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "jadedumpling719.com": {
    "w": [
@@ -121040,7 +121029,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "noodlepointor.com": {
    "w": [
@@ -121131,7 +121120,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "chicken4uwarrenton.com": {
    "w": [
@@ -121351,7 +121340,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "gaolhao.com": {
    "w": [
@@ -126482,7 +126471,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "umamilex.com": {
    "w": [
@@ -126530,7 +126519,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "jbcct.com": {
    "w": [
@@ -126573,7 +126562,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "shikihalfmoonbay.com": {
    "w": [
@@ -126621,7 +126610,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushiukai.com": {
    "w": [
@@ -126712,7 +126701,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kaiasdanville.com": {
    "w": [
@@ -126808,7 +126797,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "weiwestnyc.com": {
    "w": [
@@ -126856,7 +126845,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sipnslurptime.cloveronline.com": {
    "w": [
@@ -126899,7 +126888,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "hanramyun.com": {
    "w": [
@@ -126947,7 +126936,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "maricopayummynoodles.com": {
    "w": [
@@ -127028,7 +127017,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "iyasushi.com": {
    "w": [
@@ -127076,7 +127065,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "aztennoodles.com": {
    "w": [
@@ -131471,7 +131460,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "miyazakisushi.com": {
    "w": [
@@ -131514,7 +131503,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yamirestaurant.com": {
    "w": [
@@ -131569,7 +131558,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sakurasmtx.com": {
    "w": [
@@ -131617,7 +131606,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushi-valley.com": {
    "w": [
@@ -131676,7 +131665,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yoonbusangukbap.com": {
    "w": [
@@ -131724,7 +131713,7 @@
     ]
    ],
    "how": "microdata",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "masaabilene.com": {
    "w": [
@@ -131772,7 +131761,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "masatx.com": {
    "w": [
@@ -131820,7 +131809,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "oyogusushi.weebly.com": {
    "w": [
@@ -131868,7 +131857,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "asiangardendacula.com": {
    "w": [
@@ -131911,7 +131900,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kmannaofficial.com": {
    "w": [
@@ -131954,7 +131943,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "bentosushifairoaks.com": {
    "w": [
@@ -132002,7 +131991,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "wzbistro.com": {
    "w": [
@@ -132045,7 +132034,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tokyowallawalla.com": {
    "w": [
@@ -132093,7 +132082,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ginzahibachi.com": {
    "w": [
@@ -132141,7 +132130,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ariyoshinyc.com": {
    "w": [
@@ -132184,7 +132173,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "njsushi.com": {
    "w": [
@@ -132232,7 +132221,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "fussion-sushi.com": {
    "w": [
@@ -132280,7 +132269,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sumomadison.com": {
    "w": [
@@ -132334,7 +132323,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-11-27"
+   "found": "2026-12-11"
   },
   "izarobatatx.com": {
    "w": [
@@ -132382,7 +132371,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kokoramenpoke.com": {
    "w": [
@@ -136603,7 +136592,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "orderotorosushi.com": {
    "w": [
@@ -136646,7 +136635,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kotetsuhawaii.com": {
    "w": [
@@ -136694,7 +136683,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "hanenyc.com": {
    "w": [
@@ -136770,7 +136759,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "lilbowlthai.com": {
    "w": [
@@ -136798,7 +136787,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "katanariverview.com": {
    "w": [
@@ -136841,7 +136830,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "ginzagourmetteriyakihousefresno.gastrobars.com": {
    "w": [
@@ -136884,7 +136873,7 @@
     []
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushihashi.com": {
    "w": [
@@ -136932,7 +136921,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "bigbowlslittleplates.com": {
    "w": [
@@ -136975,7 +136964,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "komeyahouston.com": {
    "w": [
@@ -140109,7 +140098,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "otorosushine.com": {
    "w": [
@@ -140137,7 +140126,7 @@
     []
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "bamboohouseiowa.com": {
    "w": [
@@ -140185,7 +140174,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "izakaya-futago.com": {
    "w": [
@@ -140248,7 +140237,7 @@
     []
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "hokaidolv.com": {
    "w": [
@@ -140296,7 +140285,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sushitenaz.com": {
    "w": [
@@ -140344,7 +140333,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "bolsbols.com": {
    "w": [
@@ -140392,7 +140381,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "yataisavannah.com": {
    "w": [
@@ -141905,7 +141894,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "bestramenintexas.com": {
    "w": [
@@ -143186,7 +143175,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tatsuramen.com/tatsu-ramen-melrose": {
    "w": [
@@ -143234,7 +143223,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "tsujita.com/westchase-tx": {
    "w": [
@@ -144265,7 +144254,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kyuramen.com/locations/arcadia": {
    "w": [
@@ -144313,7 +144302,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "taishokenusa.com/milpitas": {
    "w": [
@@ -144380,7 +144369,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "taishokenusa.com/nyc": {
    "w": [
@@ -144447,7 +144436,7 @@
     ]
    ],
    "how": "jsonld",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "zenramensushiburrito.com/cartersville": {
    "w": [
@@ -145445,7 +145434,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "sohomb.com/myrtle-beach-soho-steak-and-seafood-sushi-bar-21st-soho-north": {
    "w": [
@@ -145541,7 +145530,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "wagamama.us/restaurants/new-york/midtown": {
    "w": [
@@ -145589,7 +145578,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "wagamama.us/restaurants/boston/boston-prudential-center": {
    "w": [
@@ -145680,7 +145669,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "statestreetmarket.com/menu/orenchi-ramen": {
    "w": [
@@ -146343,7 +146332,7 @@
     ]
    ],
    "how": "text2",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "group.bishamon-ten.com/midoh": {
    "w": [
@@ -148322,7 +148311,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/aventura-fl": {
    "w": [
@@ -148370,7 +148359,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/orlando-fl-waterford-lakes-town-center": {
    "w": [
@@ -148418,7 +148407,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/wellington-fl": {
    "w": [
@@ -148466,7 +148455,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/san-diego-ca-mission-valley": {
    "w": [
@@ -148562,7 +148551,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/san-antonio-tx": {
    "w": [
@@ -148610,7 +148599,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/sunset-valley-tx": {
    "w": [
@@ -148706,7 +148695,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/pflugerville-tx": {
    "w": [
@@ -148802,7 +148791,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/carrollton-tx": {
    "w": [
@@ -148850,7 +148839,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/torrance-ca": {
    "w": [
@@ -148898,7 +148887,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/los-angeles-ca-sawtelle": {
    "w": [
@@ -148946,7 +148935,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/cypress-ca": {
    "w": [
@@ -148994,7 +148983,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/garden-grove-ca": {
    "w": [
@@ -149042,7 +149031,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/los-angeles-ca-little-tokyo": {
    "w": [
@@ -149090,7 +149079,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/sherman-oaks-ca": {
    "w": [
@@ -149138,7 +149127,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/arcadia-ca": {
    "w": [
@@ -149186,7 +149175,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/temecula-ca": {
    "w": [
@@ -149282,7 +149271,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/phoenix-az-camelback": {
    "w": [
@@ -149330,7 +149319,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/irvine-ca": {
    "w": [
@@ -149378,7 +149367,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/orange-ca": {
    "w": [
@@ -149474,7 +149463,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/rancho-cucamonga-ca": {
    "w": [
@@ -149522,7 +149511,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/sugar-land": {
    "w": [
@@ -149618,7 +149607,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/katy-tx": {
    "w": [
@@ -149666,7 +149655,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/houston-tx-midtown": {
    "w": [
@@ -149714,7 +149703,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/the-woodlands-tx": {
    "w": [
@@ -149810,7 +149799,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/frisco-tx": {
    "w": [
@@ -149858,7 +149847,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/doraville-ga": {
    "w": [
@@ -149906,7 +149895,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/union-city-ca": {
    "w": [
@@ -149954,7 +149943,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/pleasanton-ca": {
    "w": [
@@ -150002,7 +149991,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/sacramento-ca-arden": {
    "w": [
@@ -150050,7 +150039,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/las-vegas-nv": {
    "w": [
@@ -150098,7 +150087,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/modesto-ca": {
    "w": [
@@ -150146,7 +150135,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/beaverton-or": {
    "w": [
@@ -150194,7 +150183,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/tacoma-wa": {
    "w": [
@@ -150242,7 +150231,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/bellevue-wa": {
    "w": [
@@ -150290,7 +150279,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/tulsa-ok": {
    "w": [
@@ -150338,7 +150327,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/boulder-co": {
    "w": [
@@ -150434,7 +150423,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/oakbrook-terrace-il": {
    "w": [
@@ -150482,7 +150471,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/troy-mi": {
    "w": [
@@ -150530,7 +150519,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/charlotte-nc": {
    "w": [
@@ -150626,7 +150615,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/washington-dc": {
    "w": [
@@ -150674,7 +150663,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/pittsburgh-pa": {
    "w": [
@@ -150722,7 +150711,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/philadelphia-pa": {
    "w": [
@@ -150770,7 +150759,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/lawrenceville-nj": {
    "w": [
@@ -150914,7 +150903,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/parsippany-nj": {
    "w": [
@@ -151010,7 +150999,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/fort-lee-nj": {
    "w": [
@@ -151058,7 +151047,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/carle-place-ny": {
    "w": [
@@ -151106,7 +151095,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/framingham-ma": {
    "w": [
@@ -151154,7 +151143,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/watertown-ma": {
    "w": [
@@ -151202,7 +151191,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "locations.noodles.com/fl/orlando/12101-university-blvd": {
    "w": [
@@ -165405,7 +165394,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "wholefoodsmarket.com/stores/downtownmiami": {
    "w": [
@@ -165501,7 +165490,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "locations.noodles.com/az/surprise/e1359": {
    "w": [
@@ -165688,7 +165677,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/fishers-in": {
    "w": [
@@ -165736,7 +165725,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/cherry-hill-nj": {
    "w": [
@@ -165784,7 +165773,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/novi-mi": {
    "w": [
@@ -165832,7 +165821,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/lake-grove-ny": {
    "w": [
@@ -165880,7 +165869,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/naperville-il": {
    "w": [
@@ -165928,7 +165917,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/webster-tx": {
    "w": [
@@ -165976,7 +165965,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/euless-tx": {
    "w": [
@@ -166024,7 +166013,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/cerritos-ca": {
    "w": [
@@ -166072,7 +166061,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/san-jose-ca": {
    "w": [
@@ -166120,7 +166109,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/cupertino-ca": {
    "w": [
@@ -166168,7 +166157,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "kurasushi.com/locations/san-francisco-ca-stonestown": {
    "w": [
@@ -166216,7 +166205,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "cyrusramsey.com/places/melanies-kitchen-asian-cuisine": {
    "w": [
@@ -172599,7 +172588,7 @@
     ]
    ],
    "how": "text",
-   "found": "2026-12-04"
+   "found": "2026-12-11"
   },
   "foodeist.com/place/mr-wasabi": {
    "w": [
