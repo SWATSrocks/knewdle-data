@@ -1,0 +1,3 @@
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-66.0788007,18.453284]},"properties":{"@type":"node","@id":10313761138,"amenity":"restaurant","cuisine":"ramen","name":"Peko Peko"}}
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-66.0656765,18.4439702]},"properties":{"@type":"node","@id":13389529401,"addr:housenumber":"1616","addr:street":"Avenida Juan Ponce de León","amenity":"restaurant","cuisine":"ramen","name":"Kaiju Noodle Bar"}}
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-65.6667731,18.3455714]},"properties":{"@type":"node","@id":13898046242,"amenity":"restaurant","cuisine":"ramen","name":"Buldak Pop","opening_hours":"We-Sa 16:00-21:00"}}
