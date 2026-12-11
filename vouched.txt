@@ -7,3 +7,5 @@ Kobe House | 933 Behrman Hwy, Terrytown, LA 70056 | kobehouseterrytown.wixsite.c
 Izakaya Nana | 13882 Metrotech Dr, Chantilly, VA 20151 | izakayanana.com
 Shin-Sen-Gumi Rosemead | 8450 E Valley Blvd Ste 103, Rosemead, CA 91770 | toasttab.com/local/order/shin-sen-gumi-hakata-ramen-rosemead
 Kazan Beverly Hills | 111 N La Cienega Blvd, Beverly Hills, CA 90211 | kazanbeverlyhills.com
+# Cool Fish LKN: its website has refused the menu check since Nov 2026; its menu (sent by the developer) lists tonkotsu ramen
+Cool Fish LKN | 21726 Catawba Ave Ste B-2, Cornelius, NC 28031 | coolfishlkn.com | 35.481192, -80.855804

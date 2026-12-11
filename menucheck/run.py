@@ -38,6 +38,8 @@ OPTOUT = ROOT / "optout.txt"
 
 # Days before a place is checked again, by last result.
 RECHECK_DAYS = {"shop": 30, "serves": 30, "none": 90, "error": 14, "robots": 120, "platform": 180}
+# A known ramen shop whose website stops answering stays listed this long after its last good read.
+KEEP_ON_ERROR_DAYS = 60
 
 
 def today() -> str:
@@ -150,7 +152,8 @@ def main() -> int:
             # Judged under older, stricter rules: look again. (Rules 7 only changed one-dish menus, so a
             # "none" from rules 6 with no ramen dish at all doesn't need another read yet.)
             due.append((1, c))
-        elif days_since(prev.get("checked")) >= RECHECK_DAYS.get(prev.get("kind", "error"), 30):
+        elif prev.get("fails") or days_since(prev.get("checked")) >= RECHECK_DAYS.get(prev.get("kind", "error"), 30):
+            # (a shop kept through a website error is read again every run until its site answers)
             due.append((2, c))
     due.sort(key=lambda x: (x[0], places_state.get(x[1]["id"], {}).get("checked") or ""))
     if args.focus.strip():
@@ -184,6 +187,17 @@ def main() -> int:
                 print("  ! site failed:", e, file=sys.stderr)
                 continue
             for place, rec in results:
+                prev = places_state.get(place["id"]) or {}
+                if (rec["kind"] == "error" and prev.get("kind") in ("shop", "serves")
+                        and prev.get("website") == place["website"]
+                        and days_since(prev.get("good") or prev.get("checked")) < KEEP_ON_ERROR_DAYS):
+                    # The site didn't answer this time (down, slow, refusing bots for a while): keep the last good
+                    # result instead of dropping a known ramen shop. It's read again next run.
+                    places_state[place["id"]] = {**prev, "good": prev.get("good") or prev.get("checked"),
+                                                 "fails": prev.get("fails", 0) + 1, "last_err": rec.get("err"),
+                                                 "checked": today()}
+                    found["kept"] += 1
+                    continue
                 found[rec["kind"]] += 1
                 examples = rec.get("examples")
                 places_state[place["id"]] = {
