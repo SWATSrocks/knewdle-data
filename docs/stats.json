@@ -19,12 +19,12 @@
     "shop": 127
   },
   "published": 2468,
-  "more_published": 1431,
+  "more_published": 1432,
   "more": {
-    "generated": "2026-12-11",
-    "published": 1431,
+    "generated": "2026-12-14",
+    "published": 1432,
     "by_way_found": {
-      "web": 9,
+      "web": 10,
       "chain": 61,
       "hall": 10,
       "noodle": 86,
@@ -35,10 +35,8 @@
       "not ramen (hidden)": 2
     },
     "vouched": {
-      "published": 7
+      "published": 8
     },
-    "web": {
-      "ok": 1
-    }
+    "web": {}
   }
 }
