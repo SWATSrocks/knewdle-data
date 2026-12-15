@@ -1,30 +1,31 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-15",
   "overture_release": "2026-11-18.0",
   "candidates": 47157,
-  "checked_this_run": 11592,
+  "checked_this_run": 1327,
   "results_this_run": {
-    "none": 147,
-    "error": 10455,
-    "serves": 868,
-    "shop": 105,
-    "robots": 17
+    "none": 117,
+    "kept": 228,
+    "serves": 959,
+    "shop": 13,
+    "robots": 1,
+    "error": 9
   },
   "all_known": {
-    "none": 29920,
+    "none": 30037,
     "platform": 2084,
-    "serves": 2341,
+    "serves": 2223,
     "error": 10464,
-    "robots": 2221,
+    "robots": 2222,
     "shop": 127
   },
-  "published": 2468,
-  "more_published": 1432,
+  "published": 2350,
+  "more_published": 1440,
   "more": {
-    "generated": "2026-12-14",
-    "published": 1432,
+    "generated": "2026-12-15",
+    "published": 1440,
     "by_way_found": {
-      "web": 10,
+      "web": 18,
       "chain": 61,
       "hall": 10,
       "noodle": 86,
@@ -37,6 +38,64 @@
     "vouched": {
       "published": 8
     },
-    "web": {}
+    "names": {
+      "app": 4983,
+      "noodle": 117,
+      "name": 93,
+      "site": 92,
+      "brand": 5
+    },
+    "foursquare": {
+      "ramen places": 3830,
+      "closed": 1292
+    },
+    "chains": {
+      "JINYA Ramen Bar": 57,
+      "Ramen Kizuki": 15,
+      "Ippudo": 3,
+      "Ichiran": 3,
+      "Hokkaido Ramen Santouka": 4,
+      "Marufuku Ramen": 1,
+      "Mensho": 8,
+      "Ramen Tatsu-ya": 8,
+      "Ramen Danbo": 3,
+      "HiroNori Craft Ramen": 1,
+      "Ramen-San": 3,
+      "Tsujita LA": 0,
+      "Daikokuya": 0,
+      "RAKKAN Ramen": 9,
+      "Momosan Ramen": 5,
+      "Hinodeya Ramen": 8,
+      "KYURAMEN": 34,
+      "Silverlake Ramen": 32,
+      "Kinton Ramen": 0,
+      "Yoshiharu Ramen": 0,
+      "Ichicoro Ramen": 0
+    },
+    "halls": {
+      "Transfer Co. Food Hall": 1,
+      "Union Market": 2,
+      "Legacy Hall": 1,
+      "Japan Village": 1,
+      "Uwajimaya Beaverton": 1,
+      "Mitsuwa Marketplace Torrance": 1,
+      "Mitsuwa Marketplace Chicago": 1,
+      "Mitsuwa Marketplace Plano": 2,
+      "Mitsuwa Marketplace Edgewater": 2,
+      "Pine Street Market": 1,
+      "North Market": 1,
+      "Time Out Market New York": 1,
+      "Halidom Eatery": 1,
+      "Chattahoochee Food Works": 1,
+      "Japan Center Malls": 5
+    },
+    "web": {
+      "unreachable": 174,
+      "no US address": 248,
+      "elsewhere": 2,
+      "empty": 11,
+      "ok": 16,
+      "not ramen": 5
+    }
   }
 }
